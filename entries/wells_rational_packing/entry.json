@@ -1,0 +1,8 @@
+{
+  "track": "A",
+  "expression": "rX/rB - nA*(nA - rA/rB - rB/(rA - rB))",
+  "authors": ["Wells"],
+  "parents": ["bartel_tau", "wells_pure_geom_packing"],
+  "found_by": "reasoning (geometry-first hypothesis C1; 56 total expressions evaluated across tau ablations and 4 packing hypotheses)",
+  "rationale": "Exact tau-class (complexity 8) rational alternative to Bartel's tau with no logarithm. Replaces (rA/rB)/log(rA/rB) (minimum at e = 2.718) with the rational packing U-shape rA/rB + rB/(rA - rB) = x + 1/(x - 1) (minimum at x = 2.0), which diverges as rA -> rB and penalizes hexagonal face-sharing non-perovskites (CsCoCl3, CsZnCl3, CsCrCl3, BaMnO3, BaRuO3) much earlier than tau. Moving CsCoCl3 and CsZnCl3 above the threshold removes the trigger of tau's iodide LOAO collapse. Expected to fail on 2-4-2 and 1-5-2 oxide perovskites with rA/rB in 2.2-2.7 (including CaTiO3 and KNbO3), because the U-shape minimum at 2.0 is too low for high-valence oxides and rises with slope +1."
+}

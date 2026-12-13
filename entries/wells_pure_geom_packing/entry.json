@@ -1,0 +1,8 @@
+{
+  "track": "A",
+  "expression": "rX/rB + rA/rB + rB/(rA - rB)",
+  "authors": ["Wells"],
+  "parents": ["bartel_tau", "goldschmidt_t"],
+  "found_by": "reasoning (pure hard-sphere packing geometry, 1 of 2 radii-only rational forms tested)",
+  "rationale": "Pure radii-only packing descriptor (same complexity 6 as Goldschmidt's t, no oxidation states, no logarithm). Combines Pauling's inverse octahedral ratio rX/rB with the rational A-site cage U-shape rA/rB + rB/(rA - rB) = x + 1/(x - 1), which diverges as rA -> rB (collapse to ilmenite/corundum) and rises for large rA/rB (hexagonal face-sharing polytypes). Measures how much of perovskite stability is captured by hard-sphere packing alone. Expected to fail across charge families: 3-3-2 oxides tolerate smaller rA/rB via stronger electrostatic binding and octahedral tilting, while 2-1-1 halides violate Pauling's electrostatic valence rule."
+}

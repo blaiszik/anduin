@@ -1,0 +1,8 @@
+{
+  "track": "A",
+  "expression": "rX/rB - nA*(nA - rA/(2*rB) - rA/(rA - rB))",
+  "authors": ["Wells"],
+  "parents": ["bartel_tau", "wells_rational_packing"],
+  "found_by": "reasoning (Pauling close-packing minimum x_min = 1 + sqrt(2) = 2.414; 56 total expressions evaluated across tau ablations and 4 packing hypotheses)",
+  "rationale": "Purely rational (logarithm-free) Track A descriptor (complexity 10, two above tau-class) derived by shifting the rational A-site packing U-shape minimum from 2.0 to Pauling's exact octahedral-cuboctahedral close-packing ratio rA/rB = 1 + sqrt(2) = 2.414 via 1 + x/2 + 1/(x - 1) = rA/(2*rB) + rA/(rA - rB). Demonstrates that tau's logarithm is not physically essential: this rational form ties tau on CV while lifting LOAO by +0.041 because it moves hexagonal CsCoCl3 and CsZnCl3 (rA/rB = 2.54, t = 1.023) cleanly above the threshold, keeping the LOAO threshold invariant across F, Cl, Br, and I. Expected to fail on small-B 2-4-2 perovskites with rB = 0.53-0.55 A (CaGeO3, SrGeO3, SrMnO3, CaMnO3) where rA/rB > 2.414 and on large-B iodides (CsSnI3, CsPbI3) where linear rX/rB still shifts the halide baseline."
+}
