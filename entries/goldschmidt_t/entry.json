@@ -1,0 +1,7 @@
+{
+  "track": "A",
+  "expression": "(rA + rX)/(sqrt(2)*(rB + rX))",
+  "authors": ["Goldschmidt 1926 (reference)"],
+  "source": "https://doi.org/10.1007/BF01507527",
+  "rationale": "Goldschmidt's tolerance factor read with a single threshold, as Track A requires. Its usual two-sided window is the Track B entry goldschmidt_t_window."
+}

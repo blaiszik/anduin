@@ -1,0 +1,7 @@
+{
+  "track": "B",
+  "module": "model.py",
+  "authors": ["Goldschmidt 1926 (reference)"],
+  "source": "https://doi.org/10.1126/sciadv.aav0693",
+  "rationale": "Goldschmidt's t with a lower and an upper bound, the way Bartel et al. evaluate it (0.825 < t < 1.059). Also the worked example of a Track B entry."
+}

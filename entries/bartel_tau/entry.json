@@ -1,0 +1,7 @@
+{
+  "track": "A",
+  "expression": "rX/rB - nA*(nA - (rA/rB)/log(rA/rB))",
+  "authors": ["Bartel et al. 2019 (reference)"],
+  "source": "https://doi.org/10.1126/sciadv.aav0693",
+  "rationale": "The published tolerance factor tau, found by SISSO. The bar for this project."
+}
