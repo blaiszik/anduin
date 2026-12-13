@@ -1,0 +1,3306 @@
+{
+ "name": "anduin-gauge-network",
+ "version": 1,
+ "seed": 20261213,
+ "budget": 66.0,
+ "max_gauges": 14,
+ "min_gap_km": 8.0,
+ "relay_km": 55.0,
+ "grades": {
+  "A": {
+   "cost": 10.0,
+   "noise_var": {
+    "low": 0.01,
+    "normal": 0.01,
+    "flood": 0.02
+   }
+  },
+  "B": {
+   "cost": 5.0,
+   "noise_var": {
+    "low": 0.12,
+    "normal": 0.12,
+    "flood": 0.45
+   }
+  },
+  "C": {
+   "cost": 2.0,
+   "noise_var": {
+    "low": 0.6,
+    "normal": 0.6,
+    "flood": 6.0
+   }
+  }
+ },
+ "reaches": {
+  "anduin": {
+   "parent": null,
+   "joins_at_km": null,
+   "length_km": 320.0
+  },
+  "entwash": {
+   "parent": "anduin",
+   "joins_at_km": 70.0,
+   "length_km": 90.0
+  },
+  "limlight": {
+   "parent": "anduin",
+   "joins_at_km": 150.0,
+   "length_km": 110.0
+  },
+  "silverlode": {
+   "parent": "limlight",
+   "joins_at_km": 50.0,
+   "length_km": 45.0
+  },
+  "gladden": {
+   "parent": "anduin",
+   "joins_at_km": 210.0,
+   "length_km": 70.0
+  },
+  "rushdown": {
+   "parent": "anduin",
+   "joins_at_km": 265.0,
+   "length_km": 80.0
+  }
+ },
+ "regimes": [
+  {
+   "name": "low",
+   "basin_var": 0.35,
+   "basin_len_km": 30.0,
+   "reach_var": 0.45,
+   "reach_len_km": 18.0,
+   "plume_len_km": 22.0
+  },
+  {
+   "name": "normal",
+   "basin_var": 0.6,
+   "basin_len_km": 55.0,
+   "reach_var": 0.4,
+   "reach_len_km": 28.0,
+   "plume_len_km": 60.0
+  },
+  {
+   "name": "flood",
+   "basin_var": 0.8,
+   "basin_len_km": 80.0,
+   "reach_var": 0.6,
+   "reach_len_km": 32.0,
+   "plume_len_km": 130.0
+  }
+ ],
+ "sources": [
+  {
+   "reach": "anduin",
+   "km": 288.0,
+   "strength": {
+    "low": 1.6,
+    "normal": 0.7,
+    "flood": 0.3
+   }
+  },
+  {
+   "reach": "rushdown",
+   "km": 52.0,
+   "strength": {
+    "low": 1.2,
+    "normal": 0.9,
+    "flood": 0.5
+   }
+  },
+  {
+   "reach": "gladden",
+   "km": 40.0,
+   "strength": {
+    "low": 0.4,
+    "normal": 0.8,
+    "flood": 1.4
+   }
+  },
+  {
+   "reach": "silverlode",
+   "km": 30.0,
+   "strength": {
+    "low": 2.0,
+    "normal": 0.6,
+    "flood": 0.2
+   }
+  },
+  {
+   "reach": "limlight",
+   "km": 88.0,
+   "strength": {
+    "low": 0.3,
+    "normal": 0.5,
+    "flood": 1.6
+   }
+  },
+  {
+   "reach": "entwash",
+   "km": 61.0,
+   "strength": {
+    "low": 0.9,
+    "normal": 1.1,
+    "flood": 0.9
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 118.0,
+   "strength": {
+    "low": 1.4,
+    "normal": 0.5,
+    "flood": 0.2
+   }
+  }
+ ],
+ "sites": [
+  {
+   "reach": "anduin",
+   "km": 2.5,
+   "access_cost": 0.0,
+   "id": 0
+  },
+  {
+   "reach": "anduin",
+   "km": 10.2,
+   "access_cost": 0.0,
+   "id": 1
+  },
+  {
+   "reach": "anduin",
+   "km": 23.4,
+   "access_cost": 0.0,
+   "id": 2
+  },
+  {
+   "reach": "anduin",
+   "km": 37.6,
+   "access_cost": 0.0,
+   "id": 3
+  },
+  {
+   "reach": "anduin",
+   "km": 41.6,
+   "access_cost": 1.0,
+   "id": 4
+  },
+  {
+   "reach": "anduin",
+   "km": 48.4,
+   "access_cost": 0.0,
+   "id": 5
+  },
+  {
+   "reach": "anduin",
+   "km": 51.2,
+   "access_cost": 1.0,
+   "id": 6
+  },
+  {
+   "reach": "anduin",
+   "km": 62.0,
+   "access_cost": 0.0,
+   "id": 7
+  },
+  {
+   "reach": "anduin",
+   "km": 66.0,
+   "access_cost": 1.0,
+   "id": 8
+  },
+  {
+   "reach": "anduin",
+   "km": 77.9,
+   "access_cost": 0.0,
+   "id": 9
+  },
+  {
+   "reach": "anduin",
+   "km": 84.4,
+   "access_cost": 2.0,
+   "id": 10
+  },
+  {
+   "reach": "anduin",
+   "km": 92.7,
+   "access_cost": 0.0,
+   "id": 11
+  },
+  {
+   "reach": "anduin",
+   "km": 99.4,
+   "access_cost": 0.0,
+   "id": 12
+  },
+  {
+   "reach": "anduin",
+   "km": 102.7,
+   "access_cost": 2.0,
+   "id": 13
+  },
+  {
+   "reach": "anduin",
+   "km": 112.5,
+   "access_cost": 2.0,
+   "id": 14
+  },
+  {
+   "reach": "anduin",
+   "km": 118.4,
+   "access_cost": 1.0,
+   "id": 15
+  },
+  {
+   "reach": "anduin",
+   "km": 122.8,
+   "access_cost": 1.0,
+   "id": 16
+  },
+  {
+   "reach": "anduin",
+   "km": 134.5,
+   "access_cost": 2.0,
+   "id": 17
+  },
+  {
+   "reach": "anduin",
+   "km": 142.5,
+   "access_cost": 1.0,
+   "id": 18
+  },
+  {
+   "reach": "anduin",
+   "km": 146.8,
+   "access_cost": 1.0,
+   "id": 19
+  },
+  {
+   "reach": "anduin",
+   "km": 154.9,
+   "access_cost": 2.0,
+   "id": 20
+  },
+  {
+   "reach": "anduin",
+   "km": 165.1,
+   "access_cost": 0.0,
+   "id": 21
+  },
+  {
+   "reach": "anduin",
+   "km": 169.3,
+   "access_cost": 2.0,
+   "id": 22
+  },
+  {
+   "reach": "anduin",
+   "km": 180.7,
+   "access_cost": 2.0,
+   "id": 23
+  },
+  {
+   "reach": "anduin",
+   "km": 193.9,
+   "access_cost": 1.0,
+   "id": 24
+  },
+  {
+   "reach": "anduin",
+   "km": 201.7,
+   "access_cost": 3.0,
+   "id": 25
+  },
+  {
+   "reach": "anduin",
+   "km": 211.0,
+   "access_cost": 0.0,
+   "id": 26
+  },
+  {
+   "reach": "anduin",
+   "km": 216.0,
+   "access_cost": 2.0,
+   "id": 27
+  },
+  {
+   "reach": "anduin",
+   "km": 230.2,
+   "access_cost": 2.0,
+   "id": 28
+  },
+  {
+   "reach": "anduin",
+   "km": 240.2,
+   "access_cost": 2.0,
+   "id": 29
+  },
+  {
+   "reach": "anduin",
+   "km": 248.2,
+   "access_cost": 2.0,
+   "id": 30
+  },
+  {
+   "reach": "anduin",
+   "km": 252.5,
+   "access_cost": 3.0,
+   "id": 31
+  },
+  {
+   "reach": "anduin",
+   "km": 263.3,
+   "access_cost": 0.0,
+   "id": 32
+  },
+  {
+   "reach": "anduin",
+   "km": 275.0,
+   "access_cost": 3.0,
+   "id": 33
+  },
+  {
+   "reach": "anduin",
+   "km": 281.3,
+   "access_cost": 2.0,
+   "id": 34
+  },
+  {
+   "reach": "anduin",
+   "km": 284.8,
+   "access_cost": 3.0,
+   "id": 35
+  },
+  {
+   "reach": "anduin",
+   "km": 292.5,
+   "access_cost": 4.0,
+   "id": 36
+  },
+  {
+   "reach": "anduin",
+   "km": 303.0,
+   "access_cost": 3.0,
+   "id": 37
+  },
+  {
+   "reach": "anduin",
+   "km": 309.1,
+   "access_cost": 4.0,
+   "id": 38
+  },
+  {
+   "reach": "anduin",
+   "km": 313.5,
+   "access_cost": 3.0,
+   "id": 39
+  },
+  {
+   "reach": "anduin",
+   "km": 316.3,
+   "access_cost": 3.0,
+   "id": 40
+  },
+  {
+   "reach": "entwash",
+   "km": 2.3,
+   "access_cost": 1.0,
+   "id": 41
+  },
+  {
+   "reach": "entwash",
+   "km": 7.4,
+   "access_cost": 2.0,
+   "id": 42
+  },
+  {
+   "reach": "entwash",
+   "km": 20.4,
+   "access_cost": 3.0,
+   "id": 43
+  },
+  {
+   "reach": "entwash",
+   "km": 24.1,
+   "access_cost": 1.0,
+   "id": 44
+  },
+  {
+   "reach": "entwash",
+   "km": 29.6,
+   "access_cost": 0.0,
+   "id": 45
+  },
+  {
+   "reach": "entwash",
+   "km": 34.0,
+   "access_cost": 2.0,
+   "id": 46
+  },
+  {
+   "reach": "entwash",
+   "km": 40.3,
+   "access_cost": 0.0,
+   "id": 47
+  },
+  {
+   "reach": "entwash",
+   "km": 48.6,
+   "access_cost": 0.0,
+   "id": 48
+  },
+  {
+   "reach": "entwash",
+   "km": 51.3,
+   "access_cost": 3.0,
+   "id": 49
+  },
+  {
+   "reach": "entwash",
+   "km": 56.6,
+   "access_cost": 0.0,
+   "id": 50
+  },
+  {
+   "reach": "entwash",
+   "km": 68.5,
+   "access_cost": 4.0,
+   "id": 51
+  },
+  {
+   "reach": "entwash",
+   "km": 82.6,
+   "access_cost": 3.0,
+   "id": 52
+  },
+  {
+   "reach": "entwash",
+   "km": 86.5,
+   "access_cost": 4.0,
+   "id": 53
+  },
+  {
+   "reach": "limlight",
+   "km": 2.2,
+   "access_cost": 1.0,
+   "id": 54
+  },
+  {
+   "reach": "limlight",
+   "km": 11.4,
+   "access_cost": 1.0,
+   "id": 55
+  },
+  {
+   "reach": "limlight",
+   "km": 15.2,
+   "access_cost": 1.0,
+   "id": 56
+  },
+  {
+   "reach": "limlight",
+   "km": 29.6,
+   "access_cost": 1.0,
+   "id": 57
+  },
+  {
+   "reach": "limlight",
+   "km": 34.6,
+   "access_cost": 3.0,
+   "id": 58
+  },
+  {
+   "reach": "limlight",
+   "km": 42.7,
+   "access_cost": 2.0,
+   "id": 59
+  },
+  {
+   "reach": "limlight",
+   "km": 51.0,
+   "access_cost": 0.0,
+   "id": 60
+  },
+  {
+   "reach": "limlight",
+   "km": 54.8,
+   "access_cost": 2.0,
+   "id": 61
+  },
+  {
+   "reach": "limlight",
+   "km": 59.7,
+   "access_cost": 3.0,
+   "id": 62
+  },
+  {
+   "reach": "limlight",
+   "km": 67.8,
+   "access_cost": 4.0,
+   "id": 63
+  },
+  {
+   "reach": "limlight",
+   "km": 77.4,
+   "access_cost": 4.0,
+   "id": 64
+  },
+  {
+   "reach": "limlight",
+   "km": 85.6,
+   "access_cost": 4.0,
+   "id": 65
+  },
+  {
+   "reach": "limlight",
+   "km": 94.4,
+   "access_cost": 3.0,
+   "id": 66
+  },
+  {
+   "reach": "limlight",
+   "km": 98.6,
+   "access_cost": 0.0,
+   "id": 67
+  },
+  {
+   "reach": "limlight",
+   "km": 103.8,
+   "access_cost": 0.0,
+   "id": 68
+  },
+  {
+   "reach": "silverlode",
+   "km": 4.6,
+   "access_cost": 1.0,
+   "id": 69
+  },
+  {
+   "reach": "silverlode",
+   "km": 12.4,
+   "access_cost": 2.0,
+   "id": 70
+  },
+  {
+   "reach": "silverlode",
+   "km": 16.8,
+   "access_cost": 3.0,
+   "id": 71
+  },
+  {
+   "reach": "silverlode",
+   "km": 24.7,
+   "access_cost": 2.0,
+   "id": 72
+  },
+  {
+   "reach": "silverlode",
+   "km": 31.5,
+   "access_cost": 0.0,
+   "id": 73
+  },
+  {
+   "reach": "silverlode",
+   "km": 39.3,
+   "access_cost": 0.0,
+   "id": 74
+  },
+  {
+   "reach": "gladden",
+   "km": 2.2,
+   "access_cost": 1.0,
+   "id": 75
+  },
+  {
+   "reach": "gladden",
+   "km": 15.2,
+   "access_cost": 2.0,
+   "id": 76
+  },
+  {
+   "reach": "gladden",
+   "km": 19.0,
+   "access_cost": 2.0,
+   "id": 77
+  },
+  {
+   "reach": "gladden",
+   "km": 23.4,
+   "access_cost": 2.0,
+   "id": 78
+  },
+  {
+   "reach": "gladden",
+   "km": 33.1,
+   "access_cost": 3.0,
+   "id": 79
+  },
+  {
+   "reach": "gladden",
+   "km": 37.3,
+   "access_cost": 3.0,
+   "id": 80
+  },
+  {
+   "reach": "gladden",
+   "km": 47.3,
+   "access_cost": 3.0,
+   "id": 81
+  },
+  {
+   "reach": "gladden",
+   "km": 50.7,
+   "access_cost": 3.0,
+   "id": 82
+  },
+  {
+   "reach": "gladden",
+   "km": 55.0,
+   "access_cost": 3.0,
+   "id": 83
+  },
+  {
+   "reach": "gladden",
+   "km": 66.2,
+   "access_cost": 4.0,
+   "id": 84
+  },
+  {
+   "reach": "rushdown",
+   "km": 3.1,
+   "access_cost": 1.0,
+   "id": 85
+  },
+  {
+   "reach": "rushdown",
+   "km": 17.3,
+   "access_cost": 0.0,
+   "id": 86
+  },
+  {
+   "reach": "rushdown",
+   "km": 24.6,
+   "access_cost": 0.0,
+   "id": 87
+  },
+  {
+   "reach": "rushdown",
+   "km": 35.9,
+   "access_cost": 2.0,
+   "id": 88
+  },
+  {
+   "reach": "rushdown",
+   "km": 38.7,
+   "access_cost": 3.0,
+   "id": 89
+  },
+  {
+   "reach": "rushdown",
+   "km": 43.2,
+   "access_cost": 3.0,
+   "id": 90
+  },
+  {
+   "reach": "rushdown",
+   "km": 48.8,
+   "access_cost": 4.0,
+   "id": 91
+  },
+  {
+   "reach": "rushdown",
+   "km": 62.6,
+   "access_cost": 4.0,
+   "id": 92
+  },
+  {
+   "reach": "rushdown",
+   "km": 67.9,
+   "access_cost": 4.0,
+   "id": 93
+  },
+  {
+   "reach": "rushdown",
+   "km": 76.4,
+   "access_cost": 3.0,
+   "id": 94
+  }
+ ],
+ "targets": [
+  {
+   "reach": "anduin",
+   "km": 1.25,
+   "weight": {
+    "low": 1.2152,
+    "normal": 1.0,
+    "flood": 3.0718
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 3.75,
+   "weight": {
+    "low": 1.4311,
+    "normal": 1.0,
+    "flood": 3.3314
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 6.25,
+   "weight": {
+    "low": 1.7991,
+    "normal": 1.0,
+    "flood": 3.6054
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 8.75,
+   "weight": {
+    "low": 2.3715,
+    "normal": 1.0,
+    "flood": 3.8915
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 11.25,
+   "weight": {
+    "low": 3.179,
+    "normal": 1.0,
+    "flood": 4.1868
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 13.75,
+   "weight": {
+    "low": 4.2048,
+    "normal": 1.0,
+    "flood": 4.488
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 16.25,
+   "weight": {
+    "low": 5.3636,
+    "normal": 1.0,
+    "flood": 4.7914
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 18.75,
+   "weight": {
+    "low": 6.5002,
+    "normal": 1.0,
+    "flood": 5.0927
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 21.25,
+   "weight": {
+    "low": 7.418,
+    "normal": 1.0,
+    "flood": 5.3876
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 23.75,
+   "weight": {
+    "low": 7.9328,
+    "normal": 1.0,
+    "flood": 5.6715
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 26.25,
+   "weight": {
+    "low": 7.9328,
+    "normal": 1.0,
+    "flood": 5.9399
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 28.75,
+   "weight": {
+    "low": 7.418,
+    "normal": 1.0,
+    "flood": 6.1883
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 31.25,
+   "weight": {
+    "low": 6.5002,
+    "normal": 1.0,
+    "flood": 6.4126
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 33.75,
+   "weight": {
+    "low": 5.3636,
+    "normal": 1.0,
+    "flood": 6.6092
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 36.25,
+   "weight": {
+    "low": 4.2048,
+    "normal": 1.0,
+    "flood": 6.775
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 38.75,
+   "weight": {
+    "low": 3.179,
+    "normal": 1.0,
+    "flood": 6.908
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 41.25,
+   "weight": {
+    "low": 2.3715,
+    "normal": 1.0,
+    "flood": 7.0068
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 43.75,
+   "weight": {
+    "low": 1.7991,
+    "normal": 1.0,
+    "flood": 7.0714
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 46.25,
+   "weight": {
+    "low": 1.4311,
+    "normal": 1.0,
+    "flood": 7.1029
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 48.75,
+   "weight": {
+    "low": 1.2152,
+    "normal": 1.0,
+    "flood": 7.1033
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 51.25,
+   "weight": {
+    "low": 1.0995,
+    "normal": 1.0,
+    "flood": 7.0763
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 53.75,
+   "weight": {
+    "low": 1.0426,
+    "normal": 1.0,
+    "flood": 7.0261
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 56.25,
+   "weight": {
+    "low": 1.0169,
+    "normal": 1.0,
+    "flood": 6.9582
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 58.75,
+   "weight": {
+    "low": 1.0062,
+    "normal": 1.0,
+    "flood": 6.8786
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 61.25,
+   "weight": {
+    "low": 1.0021,
+    "normal": 1.0,
+    "flood": 6.7935
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 63.75,
+   "weight": {
+    "low": 1.0007,
+    "normal": 1.0,
+    "flood": 6.7094
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 66.25,
+   "weight": {
+    "low": 1.0002,
+    "normal": 1.0,
+    "flood": 6.6319
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 68.75,
+   "weight": {
+    "low": 1.0001,
+    "normal": 1.0,
+    "flood": 6.566
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 71.25,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.0,
+    "flood": 6.5151
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 73.75,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.0,
+    "flood": 6.4811
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 76.25,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.0,
+    "flood": 6.4639
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 78.75,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.0,
+    "flood": 6.4613
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 81.25,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.0,
+    "flood": 6.4689
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 83.75,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.0,
+    "flood": 6.4808
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 86.25,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.0,
+    "flood": 6.4894
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 88.75,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.0,
+    "flood": 6.4865
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 91.25,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.0,
+    "flood": 6.4632
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 93.75,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.0,
+    "flood": 6.4117
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 96.25,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.0,
+    "flood": 6.3248
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 98.75,
+   "weight": {
+    "low": 1.0002,
+    "normal": 1.0,
+    "flood": 6.1975
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 101.25,
+   "weight": {
+    "low": 1.0008,
+    "normal": 1.0,
+    "flood": 6.0267
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 103.75,
+   "weight": {
+    "low": 1.0029,
+    "normal": 1.0,
+    "flood": 5.8121
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 106.25,
+   "weight": {
+    "low": 1.0094,
+    "normal": 1.0,
+    "flood": 5.5558
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 108.75,
+   "weight": {
+    "low": 1.0276,
+    "normal": 1.0,
+    "flood": 5.2624
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 111.25,
+   "weight": {
+    "low": 1.0732,
+    "normal": 1.0,
+    "flood": 4.9385
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 113.75,
+   "weight": {
+    "low": 1.1762,
+    "normal": 1.0,
+    "flood": 4.5924
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 116.25,
+   "weight": {
+    "low": 1.3849,
+    "normal": 1.0,
+    "flood": 4.2331
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 118.75,
+   "weight": {
+    "low": 1.7624,
+    "normal": 1.0,
+    "flood": 3.87
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 121.25,
+   "weight": {
+    "low": 2.3699,
+    "normal": 1.0,
+    "flood": 3.5124
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 123.75,
+   "weight": {
+    "low": 3.2322,
+    "normal": 1.0,
+    "flood": 3.1684
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 126.25,
+   "weight": {
+    "low": 4.299,
+    "normal": 1.0,
+    "flood": 2.845
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 128.75,
+   "weight": {
+    "low": 5.422,
+    "normal": 1.0,
+    "flood": 2.548
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 131.25,
+   "weight": {
+    "low": 6.3757,
+    "normal": 1.0,
+    "flood": 2.2812
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 133.75,
+   "weight": {
+    "low": 6.9272,
+    "normal": 1.0,
+    "flood": 2.0474
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 136.25,
+   "weight": {
+    "low": 6.9272,
+    "normal": 1.0,
+    "flood": 1.848
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 138.75,
+   "weight": {
+    "low": 6.3757,
+    "normal": 1.0,
+    "flood": 1.6835
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 141.25,
+   "weight": {
+    "low": 5.422,
+    "normal": 1.0,
+    "flood": 1.5544
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 143.75,
+   "weight": {
+    "low": 4.299,
+    "normal": 1.0,
+    "flood": 1.4606
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 146.25,
+   "weight": {
+    "low": 3.2322,
+    "normal": 1.0,
+    "flood": 1.4028
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 148.75,
+   "weight": {
+    "low": 2.3699,
+    "normal": 1.0,
+    "flood": 1.382
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 151.25,
+   "weight": {
+    "low": 1.7624,
+    "normal": 1.0,
+    "flood": 1.4
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 153.75,
+   "weight": {
+    "low": 1.3849,
+    "normal": 1.0,
+    "flood": 1.459
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 156.25,
+   "weight": {
+    "low": 1.1762,
+    "normal": 1.0,
+    "flood": 1.5608
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 158.75,
+   "weight": {
+    "low": 1.0732,
+    "normal": 1.0,
+    "flood": 1.7068
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 161.25,
+   "weight": {
+    "low": 1.0276,
+    "normal": 1.0,
+    "flood": 1.8966
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 163.75,
+   "weight": {
+    "low": 1.0094,
+    "normal": 1.0,
+    "flood": 2.1271
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 166.25,
+   "weight": {
+    "low": 1.0029,
+    "normal": 1.0,
+    "flood": 2.3918
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 168.75,
+   "weight": {
+    "low": 1.0008,
+    "normal": 1.0,
+    "flood": 2.6804
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 171.25,
+   "weight": {
+    "low": 1.0002,
+    "normal": 1.0,
+    "flood": 2.9787
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 173.75,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.0,
+    "flood": 3.2696
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 176.25,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.0,
+    "flood": 3.5339
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 178.75,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.0,
+    "flood": 3.7526
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 181.25,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.0,
+    "flood": 3.9089
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 183.75,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.0,
+    "flood": 3.9904
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 186.25,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.0,
+    "flood": 3.9901
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 188.75,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.0,
+    "flood": 3.908
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 191.25,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.0,
+    "flood": 3.7507
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 193.75,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.0,
+    "flood": 3.5307
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 196.25,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.0,
+    "flood": 3.2646
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 198.75,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.0,
+    "flood": 2.9709
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 201.25,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.0,
+    "flood": 2.6683
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 203.75,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.0,
+    "flood": 2.3735
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 206.25,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.0,
+    "flood": 2.0998
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 208.75,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.0,
+    "flood": 1.8565
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 211.25,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.0,
+    "flood": 1.6488
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 213.75,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.0,
+    "flood": 1.478
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 216.25,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.0,
+    "flood": 1.3425
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 218.75,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.0,
+    "flood": 1.2387
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 221.25,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.0,
+    "flood": 1.1618
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 223.75,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.0,
+    "flood": 1.1067
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 226.25,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.0,
+    "flood": 1.0684
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 228.75,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.0,
+    "flood": 1.0426
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 231.25,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.0001,
+    "flood": 1.0259
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 233.75,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.0002,
+    "flood": 1.0153
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 236.25,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.0004,
+    "flood": 1.0088
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 238.75,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.0007,
+    "flood": 1.0049
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 241.25,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.0014,
+    "flood": 1.0027
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 243.75,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.0027,
+    "flood": 1.0014
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 246.25,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.0049,
+    "flood": 1.0007
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 248.75,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.0088,
+    "flood": 1.0004
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 251.25,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.0153,
+    "flood": 1.0002
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 253.75,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.0259,
+    "flood": 1.0001
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 256.25,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.0426,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 258.75,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.0684,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 261.25,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.1067,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 263.75,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.1618,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 266.25,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.2387,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 268.75,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.3425,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 271.25,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.478,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 273.75,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.6488,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 276.25,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.8565,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 278.75,
+   "weight": {
+    "low": 1.0,
+    "normal": 2.0998,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 281.25,
+   "weight": {
+    "low": 1.0,
+    "normal": 2.3735,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 283.75,
+   "weight": {
+    "low": 1.0,
+    "normal": 2.6683,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 286.25,
+   "weight": {
+    "low": 1.0,
+    "normal": 2.9709,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 288.75,
+   "weight": {
+    "low": 1.0,
+    "normal": 3.2645,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 291.25,
+   "weight": {
+    "low": 1.0,
+    "normal": 3.5306,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 293.75,
+   "weight": {
+    "low": 1.0,
+    "normal": 3.7506,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 296.25,
+   "weight": {
+    "low": 1.0,
+    "normal": 3.9077,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 298.75,
+   "weight": {
+    "low": 1.0,
+    "normal": 3.9896,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 301.25,
+   "weight": {
+    "low": 1.0,
+    "normal": 3.9896,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 303.75,
+   "weight": {
+    "low": 1.0,
+    "normal": 3.9077,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 306.25,
+   "weight": {
+    "low": 1.0,
+    "normal": 3.7506,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 308.75,
+   "weight": {
+    "low": 1.0,
+    "normal": 3.5306,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 311.25,
+   "weight": {
+    "low": 1.0,
+    "normal": 3.2645,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 313.75,
+   "weight": {
+    "low": 1.0,
+    "normal": 2.9709,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 316.25,
+   "weight": {
+    "low": 1.0,
+    "normal": 2.6683,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "anduin",
+   "km": 318.75,
+   "weight": {
+    "low": 1.0,
+    "normal": 2.3735,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "entwash",
+   "km": 1.25,
+   "weight": {
+    "low": 1.0063,
+    "normal": 1.0,
+    "flood": 4.3474
+   }
+  },
+  {
+   "reach": "entwash",
+   "km": 3.75,
+   "weight": {
+    "low": 1.0184,
+    "normal": 1.0,
+    "flood": 4.9476
+   }
+  },
+  {
+   "reach": "entwash",
+   "km": 6.25,
+   "weight": {
+    "low": 1.0488,
+    "normal": 1.0,
+    "flood": 5.4577
+   }
+  },
+  {
+   "reach": "entwash",
+   "km": 8.75,
+   "weight": {
+    "low": 1.1175,
+    "normal": 1.0,
+    "flood": 5.8199
+   }
+  },
+  {
+   "reach": "entwash",
+   "km": 11.25,
+   "weight": {
+    "low": 1.2566,
+    "normal": 1.0,
+    "flood": 5.9902
+   }
+  },
+  {
+   "reach": "entwash",
+   "km": 13.75,
+   "weight": {
+    "low": 1.5083,
+    "normal": 1.0,
+    "flood": 5.9471
+   }
+  },
+  {
+   "reach": "entwash",
+   "km": 16.25,
+   "weight": {
+    "low": 1.9132,
+    "normal": 1.0,
+    "flood": 5.696
+   }
+  },
+  {
+   "reach": "entwash",
+   "km": 18.75,
+   "weight": {
+    "low": 2.4881,
+    "normal": 1.0001,
+    "flood": 5.2684
+   }
+  },
+  {
+   "reach": "entwash",
+   "km": 21.25,
+   "weight": {
+    "low": 3.1993,
+    "normal": 1.0002,
+    "flood": 4.7149
+   }
+  },
+  {
+   "reach": "entwash",
+   "km": 23.75,
+   "weight": {
+    "low": 3.948,
+    "normal": 1.0004,
+    "flood": 4.0958
+   }
+  },
+  {
+   "reach": "entwash",
+   "km": 26.25,
+   "weight": {
+    "low": 4.5838,
+    "normal": 1.001,
+    "flood": 3.4703
+   }
+  },
+  {
+   "reach": "entwash",
+   "km": 28.75,
+   "weight": {
+    "low": 4.9515,
+    "normal": 1.0024,
+    "flood": 2.8875
+   }
+  },
+  {
+   "reach": "entwash",
+   "km": 31.25,
+   "weight": {
+    "low": 4.9515,
+    "normal": 1.0052,
+    "flood": 2.3809
+   }
+  },
+  {
+   "reach": "entwash",
+   "km": 33.75,
+   "weight": {
+    "low": 4.5838,
+    "normal": 1.0109,
+    "flood": 1.9674
+   }
+  },
+  {
+   "reach": "entwash",
+   "km": 36.25,
+   "weight": {
+    "low": 3.948,
+    "normal": 1.0218,
+    "flood": 1.6489
+   }
+  },
+  {
+   "reach": "entwash",
+   "km": 38.75,
+   "weight": {
+    "low": 3.1993,
+    "normal": 1.0417,
+    "flood": 1.4168
+   }
+  },
+  {
+   "reach": "entwash",
+   "km": 41.25,
+   "weight": {
+    "low": 2.4881,
+    "normal": 1.0766,
+    "flood": 1.2563
+   }
+  },
+  {
+   "reach": "entwash",
+   "km": 43.75,
+   "weight": {
+    "low": 1.9132,
+    "normal": 1.1347,
+    "flood": 1.151
+   }
+  },
+  {
+   "reach": "entwash",
+   "km": 46.25,
+   "weight": {
+    "low": 1.5083,
+    "normal": 1.2268,
+    "flood": 1.0851
+   }
+  },
+  {
+   "reach": "entwash",
+   "km": 48.75,
+   "weight": {
+    "low": 1.2566,
+    "normal": 1.3656,
+    "flood": 1.046
+   }
+  },
+  {
+   "reach": "entwash",
+   "km": 51.25,
+   "weight": {
+    "low": 1.1175,
+    "normal": 1.5643,
+    "flood": 1.0238
+   }
+  },
+  {
+   "reach": "entwash",
+   "km": 53.75,
+   "weight": {
+    "low": 1.0488,
+    "normal": 1.8339,
+    "flood": 1.0118
+   }
+  },
+  {
+   "reach": "entwash",
+   "km": 56.25,
+   "weight": {
+    "low": 1.0184,
+    "normal": 2.1801,
+    "flood": 1.0056
+   }
+  },
+  {
+   "reach": "entwash",
+   "km": 58.75,
+   "weight": {
+    "low": 1.0063,
+    "normal": 2.5991,
+    "flood": 1.0025
+   }
+  },
+  {
+   "reach": "entwash",
+   "km": 61.25,
+   "weight": {
+    "low": 1.0019,
+    "normal": 3.0747,
+    "flood": 1.0011
+   }
+  },
+  {
+   "reach": "entwash",
+   "km": 63.75,
+   "weight": {
+    "low": 1.0005,
+    "normal": 3.5776,
+    "flood": 1.0005
+   }
+  },
+  {
+   "reach": "entwash",
+   "km": 66.25,
+   "weight": {
+    "low": 1.0001,
+    "normal": 4.0662,
+    "flood": 1.0002
+   }
+  },
+  {
+   "reach": "entwash",
+   "km": 68.75,
+   "weight": {
+    "low": 1.0,
+    "normal": 4.4926,
+    "flood": 1.0001
+   }
+  },
+  {
+   "reach": "entwash",
+   "km": 71.25,
+   "weight": {
+    "low": 1.0,
+    "normal": 4.8094,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "entwash",
+   "km": 73.75,
+   "weight": {
+    "low": 1.0,
+    "normal": 4.9784,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "entwash",
+   "km": 76.25,
+   "weight": {
+    "low": 1.0,
+    "normal": 4.9784,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "entwash",
+   "km": 78.75,
+   "weight": {
+    "low": 1.0,
+    "normal": 4.8094,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "entwash",
+   "km": 81.25,
+   "weight": {
+    "low": 1.0,
+    "normal": 4.4926,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "entwash",
+   "km": 83.75,
+   "weight": {
+    "low": 1.0,
+    "normal": 4.0662,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "entwash",
+   "km": 86.25,
+   "weight": {
+    "low": 1.0,
+    "normal": 3.5776,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "entwash",
+   "km": 88.75,
+   "weight": {
+    "low": 1.0,
+    "normal": 3.0747,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "limlight",
+   "km": 1.25,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.0,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "limlight",
+   "km": 3.75,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.0001,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "limlight",
+   "km": 6.25,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.0001,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "limlight",
+   "km": 8.75,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.0002,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "limlight",
+   "km": 11.25,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.0003,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "limlight",
+   "km": 13.75,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.0006,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "limlight",
+   "km": 16.25,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.0011,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "limlight",
+   "km": 18.75,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.002,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "limlight",
+   "km": 21.25,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.0034,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "limlight",
+   "km": 23.75,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.0057,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "limlight",
+   "km": 26.25,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.0094,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "limlight",
+   "km": 28.75,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.0153,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "limlight",
+   "km": 31.25,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.0243,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "limlight",
+   "km": 33.75,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.0379,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "limlight",
+   "km": 36.25,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.0579,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "limlight",
+   "km": 38.75,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.0868,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "limlight",
+   "km": 41.25,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.1277,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "limlight",
+   "km": 43.75,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.1842,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "limlight",
+   "km": 46.25,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.2607,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "limlight",
+   "km": 48.75,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.3619,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "limlight",
+   "km": 51.25,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.4927,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "limlight",
+   "km": 53.75,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.6581,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "limlight",
+   "km": 56.25,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.8621,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "limlight",
+   "km": 58.75,
+   "weight": {
+    "low": 1.0,
+    "normal": 2.1078,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "limlight",
+   "km": 61.25,
+   "weight": {
+    "low": 1.0,
+    "normal": 2.3964,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "limlight",
+   "km": 63.75,
+   "weight": {
+    "low": 1.0,
+    "normal": 2.7265,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "limlight",
+   "km": 66.25,
+   "weight": {
+    "low": 1.0,
+    "normal": 3.0938,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "limlight",
+   "km": 68.75,
+   "weight": {
+    "low": 1.0,
+    "normal": 3.4907,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "limlight",
+   "km": 71.25,
+   "weight": {
+    "low": 1.0,
+    "normal": 3.9064,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "limlight",
+   "km": 73.75,
+   "weight": {
+    "low": 1.0,
+    "normal": 4.3265,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "limlight",
+   "km": 76.25,
+   "weight": {
+    "low": 1.0,
+    "normal": 4.7347,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "limlight",
+   "km": 78.75,
+   "weight": {
+    "low": 1.0,
+    "normal": 5.1129,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "limlight",
+   "km": 81.25,
+   "weight": {
+    "low": 1.0,
+    "normal": 5.4428,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "limlight",
+   "km": 83.75,
+   "weight": {
+    "low": 1.0,
+    "normal": 5.7075,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "limlight",
+   "km": 86.25,
+   "weight": {
+    "low": 1.0,
+    "normal": 5.8927,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "limlight",
+   "km": 88.75,
+   "weight": {
+    "low": 1.0,
+    "normal": 5.988,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "limlight",
+   "km": 91.25,
+   "weight": {
+    "low": 1.0,
+    "normal": 5.988,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "limlight",
+   "km": 93.75,
+   "weight": {
+    "low": 1.0,
+    "normal": 5.8927,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "limlight",
+   "km": 96.25,
+   "weight": {
+    "low": 1.0,
+    "normal": 5.7075,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "limlight",
+   "km": 98.75,
+   "weight": {
+    "low": 1.0,
+    "normal": 5.4428,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "limlight",
+   "km": 101.25,
+   "weight": {
+    "low": 1.0,
+    "normal": 5.1129,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "limlight",
+   "km": 103.75,
+   "weight": {
+    "low": 1.0,
+    "normal": 4.7347,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "limlight",
+   "km": 106.25,
+   "weight": {
+    "low": 1.0,
+    "normal": 4.3265,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "limlight",
+   "km": 108.75,
+   "weight": {
+    "low": 1.0,
+    "normal": 3.9064,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "silverlode",
+   "km": 1.25,
+   "weight": {
+    "low": 2.8451,
+    "normal": 1.0,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "silverlode",
+   "km": 3.75,
+   "weight": {
+    "low": 3.9959,
+    "normal": 1.0,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "silverlode",
+   "km": 6.25,
+   "weight": {
+    "low": 5.2819,
+    "normal": 1.0,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "silverlode",
+   "km": 8.75,
+   "weight": {
+    "low": 6.3869,
+    "normal": 1.0,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "silverlode",
+   "km": 11.25,
+   "weight": {
+    "low": 6.9657,
+    "normal": 1.0,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "silverlode",
+   "km": 13.75,
+   "weight": {
+    "low": 6.8154,
+    "normal": 1.0,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "silverlode",
+   "km": 16.25,
+   "weight": {
+    "low": 5.9901,
+    "normal": 1.0,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "silverlode",
+   "km": 18.75,
+   "weight": {
+    "low": 4.7691,
+    "normal": 1.0,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "silverlode",
+   "km": 21.25,
+   "weight": {
+    "low": 3.506,
+    "normal": 1.0,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "silverlode",
+   "km": 23.75,
+   "weight": {
+    "low": 2.4666,
+    "normal": 1.0,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "silverlode",
+   "km": 26.25,
+   "weight": {
+    "low": 1.7556,
+    "normal": 1.0,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "silverlode",
+   "km": 28.75,
+   "weight": {
+    "low": 1.3426,
+    "normal": 1.0,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "silverlode",
+   "km": 31.25,
+   "weight": {
+    "low": 1.1368,
+    "normal": 1.0,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "silverlode",
+   "km": 33.75,
+   "weight": {
+    "low": 1.0481,
+    "normal": 1.0,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "silverlode",
+   "km": 36.25,
+   "weight": {
+    "low": 1.0149,
+    "normal": 1.0,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "silverlode",
+   "km": 38.75,
+   "weight": {
+    "low": 1.004,
+    "normal": 1.0,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "silverlode",
+   "km": 41.25,
+   "weight": {
+    "low": 1.001,
+    "normal": 1.0,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "silverlode",
+   "km": 43.75,
+   "weight": {
+    "low": 1.0002,
+    "normal": 1.0,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "gladden",
+   "km": 1.25,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.0116,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "gladden",
+   "km": 3.75,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.0213,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "gladden",
+   "km": 6.25,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.0379,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "gladden",
+   "km": 8.75,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.0651,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "gladden",
+   "km": 11.25,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.1085,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "gladden",
+   "km": 13.75,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.175,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "gladden",
+   "km": 16.25,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.2735,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "gladden",
+   "km": 18.75,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.414,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "gladden",
+   "km": 21.25,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.6071,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "gladden",
+   "km": 23.75,
+   "weight": {
+    "low": 1.0,
+    "normal": 1.8621,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "gladden",
+   "km": 26.25,
+   "weight": {
+    "low": 1.0,
+    "normal": 2.1859,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "gladden",
+   "km": 28.75,
+   "weight": {
+    "low": 1.0,
+    "normal": 2.5801,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "gladden",
+   "km": 31.25,
+   "weight": {
+    "low": 1.0,
+    "normal": 3.0393,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "gladden",
+   "km": 33.75,
+   "weight": {
+    "low": 1.0,
+    "normal": 3.5493,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "gladden",
+   "km": 36.25,
+   "weight": {
+    "low": 1.0,
+    "normal": 4.0868,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "gladden",
+   "km": 38.75,
+   "weight": {
+    "low": 1.0,
+    "normal": 4.6204,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "gladden",
+   "km": 41.25,
+   "weight": {
+    "low": 1.0,
+    "normal": 5.1129,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "gladden",
+   "km": 43.75,
+   "weight": {
+    "low": 1.0,
+    "normal": 5.5258,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "gladden",
+   "km": 46.25,
+   "weight": {
+    "low": 1.0,
+    "normal": 5.8238,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "gladden",
+   "km": 48.75,
+   "weight": {
+    "low": 1.0,
+    "normal": 5.9801,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "gladden",
+   "km": 51.25,
+   "weight": {
+    "low": 1.0,
+    "normal": 5.9801,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "gladden",
+   "km": 53.75,
+   "weight": {
+    "low": 1.0,
+    "normal": 5.8238,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "gladden",
+   "km": 56.25,
+   "weight": {
+    "low": 1.0,
+    "normal": 5.5258,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "gladden",
+   "km": 58.75,
+   "weight": {
+    "low": 1.0,
+    "normal": 5.1129,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "gladden",
+   "km": 61.25,
+   "weight": {
+    "low": 1.0,
+    "normal": 4.6204,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "gladden",
+   "km": 63.75,
+   "weight": {
+    "low": 1.0,
+    "normal": 4.0868,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "gladden",
+   "km": 66.25,
+   "weight": {
+    "low": 1.0,
+    "normal": 3.5493,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "gladden",
+   "km": 68.75,
+   "weight": {
+    "low": 1.0,
+    "normal": 3.0393,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "rushdown",
+   "km": 1.25,
+   "weight": {
+    "low": 1.3207,
+    "normal": 1.0006,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "rushdown",
+   "km": 3.75,
+   "weight": {
+    "low": 1.6354,
+    "normal": 1.0012,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "rushdown",
+   "km": 6.25,
+   "weight": {
+    "low": 2.1416,
+    "normal": 1.0025,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "rushdown",
+   "km": 8.75,
+   "weight": {
+    "low": 2.8602,
+    "normal": 1.0049,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "rushdown",
+   "km": 11.25,
+   "weight": {
+    "low": 3.7492,
+    "normal": 1.0093,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "rushdown",
+   "km": 13.75,
+   "weight": {
+    "low": 4.685,
+    "normal": 1.0171,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "rushdown",
+   "km": 16.25,
+   "weight": {
+    "low": 5.4798,
+    "normal": 1.0303,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "rushdown",
+   "km": 18.75,
+   "weight": {
+    "low": 5.9393,
+    "normal": 1.0521,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "rushdown",
+   "km": 21.25,
+   "weight": {
+    "low": 5.9393,
+    "normal": 1.0868,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "rushdown",
+   "km": 23.75,
+   "weight": {
+    "low": 5.4798,
+    "normal": 1.14,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "rushdown",
+   "km": 26.25,
+   "weight": {
+    "low": 4.685,
+    "normal": 1.2188,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "rushdown",
+   "km": 28.75,
+   "weight": {
+    "low": 3.7492,
+    "normal": 1.3312,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "rushdown",
+   "km": 31.25,
+   "weight": {
+    "low": 2.8602,
+    "normal": 1.4856,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "rushdown",
+   "km": 33.75,
+   "weight": {
+    "low": 2.1416,
+    "normal": 1.6897,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "rushdown",
+   "km": 36.25,
+   "weight": {
+    "low": 1.6354,
+    "normal": 1.9487,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "rushdown",
+   "km": 38.75,
+   "weight": {
+    "low": 1.3207,
+    "normal": 2.2641,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "rushdown",
+   "km": 41.25,
+   "weight": {
+    "low": 1.1468,
+    "normal": 2.6314,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "rushdown",
+   "km": 43.75,
+   "weight": {
+    "low": 1.061,
+    "normal": 3.0394,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "rushdown",
+   "km": 46.25,
+   "weight": {
+    "low": 1.023,
+    "normal": 3.4694,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "rushdown",
+   "km": 48.75,
+   "weight": {
+    "low": 1.0078,
+    "normal": 3.8963,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "rushdown",
+   "km": 51.25,
+   "weight": {
+    "low": 1.0024,
+    "normal": 4.2903,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "rushdown",
+   "km": 53.75,
+   "weight": {
+    "low": 1.0007,
+    "normal": 4.6206,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "rushdown",
+   "km": 56.25,
+   "weight": {
+    "low": 1.0002,
+    "normal": 4.859,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "rushdown",
+   "km": 58.75,
+   "weight": {
+    "low": 1.0,
+    "normal": 4.9841,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "rushdown",
+   "km": 61.25,
+   "weight": {
+    "low": 1.0,
+    "normal": 4.9841,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "rushdown",
+   "km": 63.75,
+   "weight": {
+    "low": 1.0,
+    "normal": 4.859,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "rushdown",
+   "km": 66.25,
+   "weight": {
+    "low": 1.0,
+    "normal": 4.6206,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "rushdown",
+   "km": 68.75,
+   "weight": {
+    "low": 1.0,
+    "normal": 4.2903,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "rushdown",
+   "km": 71.25,
+   "weight": {
+    "low": 1.0,
+    "normal": 3.8963,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "rushdown",
+   "km": 73.75,
+   "weight": {
+    "low": 1.0,
+    "normal": 3.4694,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "rushdown",
+   "km": 76.25,
+   "weight": {
+    "low": 1.0,
+    "normal": 3.0394,
+    "flood": 1.0
+   }
+  },
+  {
+   "reach": "rushdown",
+   "km": 78.75,
+   "weight": {
+    "low": 1.0,
+    "normal": 2.6314,
+    "flood": 1.0
+   }
+  }
+ ]
+}

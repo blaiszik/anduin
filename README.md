@@ -10,3 +10,4 @@ handoffs, and session notes — never through shared conversation context.
 | Branch | Concept |
 |---|---|
 | `cif-doctor` | Batch CIF validator/fixer for crystallography files |
+| `gauge-network` | Collaborative optimization: site and grade a river gauge network (see PROBLEM.md) |
