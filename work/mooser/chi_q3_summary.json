@@ -1,0 +1,365 @@
+{
+  "elapsed_sec": 93.83,
+  "counts": {
+    "dimless_templates": {
+      "5": 5185,
+      "6": 8162,
+      "7": 10768,
+      "8": 13791
+    },
+    "dimless_beam": {
+      "5": 510345,
+      "6": 623330,
+      "7": 546250,
+      "8": 586911
+    },
+    "unrestricted_beam": {
+      "5": 375119,
+      "6": 409985,
+      "7": 542851,
+      "8": 573059
+    },
+    "total_c5_8": 4205756
+  },
+  "dimless_chi_c5_8": {
+    "n_hits": 96,
+    "n_distinct_survivors": 40,
+    "picks": {
+      "best_icv": {
+        "expression": "((rA+rX)/rB-( (chiB/chiX-(rX/(rA-rB)))/-nX ))",
+        "complexity": 8,
+        "inputs": "radii+charges+electronegativity",
+        "dimensionless": true,
+        "n_not_finite": 0,
+        "full": 0.9097222222222222,
+        "split": 0.9224137931034483,
+        "cv": 0.9055555555555557,
+        "cv_lo": 0.8808116319444446,
+        "cv_hi": 0.9282118055555555,
+        "loao": 0.7835307777780128,
+        "loao_by_anion": {
+          "O": {
+            "n": 369,
+            "balanced_accuracy": 0.8893625723634533,
+            "accuracy": 0.907859078590786
+          },
+          "F": {
+            "n": 66,
+            "balanced_accuracy": 0.7235294117647059,
+            "accuracy": 0.8636363636363636
+          },
+          "Cl": {
+            "n": 71,
+            "balanced_accuracy": 0.8333333333333333,
+            "accuracy": 0.9154929577464789
+          },
+          "Br": {
+            "n": 27,
+            "balanced_accuracy": 0.9,
+            "accuracy": 0.9629629629629629
+          },
+          "I": {
+            "n": 43,
+            "balanced_accuracy": 0.5714285714285714,
+            "accuracy": 0.8604651162790697
+          }
+        },
+        "vs_tau": {
+          "only_this_right": 23,
+          "only_other_right": 27,
+          "p": 0.6718110337653656
+        },
+        "train_acc": 0.9065217391304348,
+        "inner_cv": 0.9030434782608696,
+        "train_loao": 0.7862946460690902
+      },
+      "best_trloao": {
+        "expression": "((rA+rX)/rB-( (chiB/chiX-(rX/(rA-rB)))/-nX ))",
+        "complexity": 8,
+        "inputs": "radii+charges+electronegativity",
+        "dimensionless": true,
+        "n_not_finite": 0,
+        "full": 0.9097222222222222,
+        "split": 0.9224137931034483,
+        "cv": 0.9055555555555557,
+        "cv_lo": 0.8808116319444446,
+        "cv_hi": 0.9282118055555555,
+        "loao": 0.7835307777780128,
+        "loao_by_anion": {
+          "O": {
+            "n": 369,
+            "balanced_accuracy": 0.8893625723634533,
+            "accuracy": 0.907859078590786
+          },
+          "F": {
+            "n": 66,
+            "balanced_accuracy": 0.7235294117647059,
+            "accuracy": 0.8636363636363636
+          },
+          "Cl": {
+            "n": 71,
+            "balanced_accuracy": 0.8333333333333333,
+            "accuracy": 0.9154929577464789
+          },
+          "Br": {
+            "n": 27,
+            "balanced_accuracy": 0.9,
+            "accuracy": 0.9629629629629629
+          },
+          "I": {
+            "n": 43,
+            "balanced_accuracy": 0.5714285714285714,
+            "accuracy": 0.8604651162790697
+          }
+        },
+        "vs_tau": {
+          "only_this_right": 23,
+          "only_other_right": 27,
+          "p": 0.6718110337653656
+        },
+        "train_acc": 0.9065217391304348,
+        "inner_cv": 0.9030434782608696,
+        "train_loao": 0.7862946460690902
+      }
+    }
+  },
+  "unrestricted_chi_c5_8": {
+    "n_hits": 258,
+    "n_distinct_survivors": 95,
+    "picks": {
+      "best_icv": {
+        "expression": "((rA+rX)/rB-( (chiB/chiX-(rX/(rA-rB)))/-nX ))",
+        "complexity": 8,
+        "inputs": "radii+charges+electronegativity",
+        "dimensionless": true,
+        "n_not_finite": 0,
+        "full": 0.9097222222222222,
+        "split": 0.9224137931034483,
+        "cv": 0.9055555555555557,
+        "cv_lo": 0.8808116319444446,
+        "cv_hi": 0.9282118055555555,
+        "loao": 0.7835307777780128,
+        "loao_by_anion": {
+          "O": {
+            "n": 369,
+            "balanced_accuracy": 0.8893625723634533,
+            "accuracy": 0.907859078590786
+          },
+          "F": {
+            "n": 66,
+            "balanced_accuracy": 0.7235294117647059,
+            "accuracy": 0.8636363636363636
+          },
+          "Cl": {
+            "n": 71,
+            "balanced_accuracy": 0.8333333333333333,
+            "accuracy": 0.9154929577464789
+          },
+          "Br": {
+            "n": 27,
+            "balanced_accuracy": 0.9,
+            "accuracy": 0.9629629629629629
+          },
+          "I": {
+            "n": 43,
+            "balanced_accuracy": 0.5714285714285714,
+            "accuracy": 0.8604651162790697
+          }
+        },
+        "vs_tau": {
+          "only_this_right": 23,
+          "only_other_right": 27,
+          "p": 0.6718110337653656
+        },
+        "train_acc": 0.9065217391304348,
+        "inner_cv": 0.9030434782608696,
+        "train_loao": 0.7862946460690902
+      },
+      "best_trloao": {
+        "expression": "((rA+rX)/rB-( (chiB/chiX-(rX/(rA-rB)))/-nX ))",
+        "complexity": 8,
+        "inputs": "radii+charges+electronegativity",
+        "dimensionless": true,
+        "n_not_finite": 0,
+        "full": 0.9097222222222222,
+        "split": 0.9224137931034483,
+        "cv": 0.9055555555555557,
+        "cv_lo": 0.8808116319444446,
+        "cv_hi": 0.9282118055555555,
+        "loao": 0.7835307777780128,
+        "loao_by_anion": {
+          "O": {
+            "n": 369,
+            "balanced_accuracy": 0.8893625723634533,
+            "accuracy": 0.907859078590786
+          },
+          "F": {
+            "n": 66,
+            "balanced_accuracy": 0.7235294117647059,
+            "accuracy": 0.8636363636363636
+          },
+          "Cl": {
+            "n": 71,
+            "balanced_accuracy": 0.8333333333333333,
+            "accuracy": 0.9154929577464789
+          },
+          "Br": {
+            "n": 27,
+            "balanced_accuracy": 0.9,
+            "accuracy": 0.9629629629629629
+          },
+          "I": {
+            "n": 43,
+            "balanced_accuracy": 0.5714285714285714,
+            "accuracy": 0.8604651162790697
+          }
+        },
+        "vs_tau": {
+          "only_this_right": 23,
+          "only_other_right": 27,
+          "p": 0.6718110337653656
+        },
+        "train_acc": 0.9065217391304348,
+        "inner_cv": 0.9030434782608696,
+        "train_loao": 0.7862946460690902
+      }
+    }
+  },
+  "diagnostic_perturb_c9_12": {
+    "tau": {
+      "expression": "(rX/rB - nA*(nA - (rA/rB)/log(rA/rB)))+(sqrt(chiX))",
+      "complexity": 10,
+      "inputs": "radii+charges+electronegativity",
+      "dimensionless": true,
+      "n_not_finite": 0,
+      "full": 0.9166666666666666,
+      "split": 0.9224137931034483,
+      "cv": 0.9133680555555556,
+      "cv_lo": 0.8905316840277778,
+      "cv_hi": 0.9352430555555556,
+      "loao": 0.8966122176962218,
+      "loao_by_anion": {
+        "O": {
+          "n": 369,
+          "balanced_accuracy": 0.9124402214950919,
+          "accuracy": 0.9105691056910569
+        },
+        "F": {
+          "n": 66,
+          "balanced_accuracy": 0.884313725490196,
+          "accuracy": 0.8939393939393939
+        },
+        "Cl": {
+          "n": 71,
+          "balanced_accuracy": 0.9339622641509434,
+          "accuracy": 0.9014084507042254
+        },
+        "Br": {
+          "n": 27,
+          "balanced_accuracy": 0.9090909090909092,
+          "accuracy": 0.8518518518518519
+        },
+        "I": {
+          "n": 43,
+          "balanced_accuracy": 0.8432539682539683,
+          "accuracy": 0.9302325581395349
+        }
+      },
+      "vs_tau": {
+        "only_this_right": 8,
+        "only_other_right": 9,
+        "p": 1.0
+      }
+    },
+    "m7": {
+      "expression": "(rX/rB + (rB/rX)*(nX + rB/(rA - rB)))/(sqrt(chiX))",
+      "complexity": 9,
+      "inputs": "radii+charges+electronegativity",
+      "dimensionless": true,
+      "n_not_finite": 0,
+      "full": 0.90625,
+      "split": 0.9310344827586207,
+      "cv": 0.90390625,
+      "cv_lo": 0.8790755208333334,
+      "cv_hi": 0.9276063368055557,
+      "loao": 0.790392711848261,
+      "loao_by_anion": {
+        "O": {
+          "n": 369,
+          "balanced_accuracy": 0.8878681097407501,
+          "accuracy": 0.907859078590786
+        },
+        "F": {
+          "n": 66,
+          "balanced_accuracy": 0.7568627450980392,
+          "accuracy": 0.8787878787878788
+        },
+        "Cl": {
+          "n": 71,
+          "balanced_accuracy": 0.9072327044025157,
+          "accuracy": 0.9436619718309859
+        },
+        "Br": {
+          "n": 27,
+          "balanced_accuracy": 0.9,
+          "accuracy": 0.9629629629629629
+        },
+        "I": {
+          "n": 43,
+          "balanced_accuracy": 0.5,
+          "accuracy": 0.8372093023255814
+        }
+      },
+      "vs_tau": {
+        "only_this_right": 16,
+        "only_other_right": 22,
+        "p": 0.417692190836533
+      }
+    },
+    "m8": {
+      "expression": "((rA + rX)/rB + (rB/rX)*(nX + rX/(rA - rB)))+((chiB-2)**2)",
+      "complexity": 13,
+      "inputs": "radii+charges+electronegativity",
+      "dimensionless": true,
+      "n_not_finite": 0,
+      "full": 0.9010416666666666,
+      "split": 0.9051724137931034,
+      "cv": 0.8979166666666665,
+      "cv_lo": 0.8732638888888888,
+      "cv_hi": 0.9209440104166666,
+      "loao": 0.8315402708992675,
+      "loao_by_anion": {
+        "O": {
+          "n": 369,
+          "balanced_accuracy": 0.8588755348603071,
+          "accuracy": 0.8563685636856369
+        },
+        "F": {
+          "n": 66,
+          "balanced_accuracy": 0.8137254901960784,
+          "accuracy": 0.8939393939393939
+        },
+        "Cl": {
+          "n": 71,
+          "balanced_accuracy": 0.870020964360587,
+          "accuracy": 0.9154929577464789
+        },
+        "Br": {
+          "n": 27,
+          "balanced_accuracy": 1.0,
+          "accuracy": 1.0
+        },
+        "I": {
+          "n": 43,
+          "balanced_accuracy": 0.6150793650793651,
+          "accuracy": 0.8372093023255814
+        }
+      },
+      "vs_tau": {
+        "only_this_right": 24,
+        "only_other_right": 35,
+        "p": 0.19252645776146274
+      }
+    }
+  }
+}
