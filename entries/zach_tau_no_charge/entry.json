@@ -1,0 +1,8 @@
+{
+  "track": "A",
+  "expression": "rX/rB + (rA/rB)/log(rA/rB)",
+  "authors": ["Zachariasen"],
+  "parents": ["bartel_tau"],
+  "found_by": "reasoning: ablation of tau, setting nA to 1 everywhere (one of 11 forms scored in work/zachariasen/ablate.py; chosen in advance as the charge-free control, not picked for its score)",
+  "rationale": "Tau with its charge terms removed: rX/rB measures how far the anion overfills the B octahedron, and rho/ln(rho) with rho = rA/rB is U-shaped with its minimum at rho = e, so it penalises an A cation that is too close in size to B and, more slowly, one that is too large. In the data the perovskite share is 3/35 at rho < 1.3, about 0.6-0.8 for 1.6 < rho < 2.72 and 3/71 above. Expected: much worse than tau on oxides, where nA = 1, 2, 3 have perovskite shares of 0.33, 0.49 and 0.83 and one threshold cannot serve them all; better than tau when iodides are held out, because tau's -nA^2 offset is what pins its threshold where the iodide perovskites miss it. It is a reference point for the radii-only map and for the charge/transfer trade-off, not a candidate to beat tau."
+}

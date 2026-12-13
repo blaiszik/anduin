@@ -1,0 +1,6 @@
+rho 1-1.3: n= 35  tau right only=  1  taylor right only=  0
+rho 1.3-1.6: n=105  tau right only= 13  taylor right only=  5
+rho 1.6-2: n=199  tau right only= 15  taylor right only=  2
+rho 2-2.72: n=166  tau right only= 17  taylor right only=  2
+rho 2.72-4: n= 34  tau right only= 14  taylor right only=  1
+rho 4-20: n= 37  tau right only=  9  taylor right only=  0

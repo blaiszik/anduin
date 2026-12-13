@@ -1,0 +1,79 @@
+threshold 4.184432714898547 <
+
+counts n / perovskites / tau errors by X x nA
+O   nA=1  n=  64  perov=  21  err=  8
+O   nA=2  n= 113  perov=  55  err= 10
+O   nA=3  n= 180  perov= 149  err=  8
+F   nA=1  n=  60  perov=  51  err=  3
+F   nA=2  n=   6  perov=   0  err=  2
+Cl  nA=1  n=  60  perov=  18  err=  6
+Cl  nA=2  n=  11  perov=   0  err=  1
+Br  nA=1  n=  20  perov=   5  err=  2
+Br  nA=2  n=   7  perov=   0  err=  0
+I   nA=1  n=  41  perov=   7  err=  4
+I   nA=2  n=   2  perov=   0  err=  0
+
+nB by X x nA:
+O 1 [np.int64(5)]
+O 2 [np.int64(4)]
+O 3 [np.int64(3)]
+F 1 [np.int64(2)]
+F 2 [np.int64(1)]
+Cl 1 [np.int64(2)]
+Cl 2 [np.int64(1)]
+Br 1 [np.int64(2)]
+Br 2 [np.int64(1)]
+I 1 [np.int64(2)]
+I 2 [np.int64(1)]
+
+rho range 1.0210526315789474 14.333333333333334  n rho<1: 0  n rho<1.2: 10
+
+errors, sorted by distance from threshold:
+CsCoCl3      lab=-1 X=Cl nA=1 nB=2 rho=2.541 rX/rB=2.45 tau=4.171
+CsZnCl3      lab=-1 X=Cl nA=1 nB=2 rho=2.541 rX/rB=2.45 tau=4.171
+AgSbO3       lab=-1 X=O  nA=1 nB=5 rho=2.133 rX/rB=2.33 tau=4.149
+CsMnBr3      lab=-1 X=Br nA=1 nB=2 rho=2.265 rX/rB=2.36 tau=4.132
+CsSnI3       lab=+1 X=I  nA=1 nB=2 rho=1.635 rX/rB=1.91 tau=4.239
+HgTiO3       lab=+1 X=O  nA=2 nB=4 rho=1.900 rX/rB=2.33 tau=4.254
+BaCoO3       lab=-1 X=O  nA=2 nB=4 rho=3.038 rX/rB=2.64 tau=4.109
+BaGeO3       lab=-1 X=O  nA=2 nB=4 rho=3.038 rX/rB=2.64 tau=4.109
+BaMnO3       lab=-1 X=O  nA=2 nB=4 rho=3.038 rX/rB=2.64 tau=4.109
+RbFeCl3      lab=-1 X=Cl nA=1 nB=2 rho=2.205 rX/rB=2.32 tau=4.109
+BiInO3       lab=+1 X=O  nA=3 nB=3 rho=1.462 rX/rB=1.75 tau=4.292
+CsTiBr3      lab=-1 X=Br nA=1 nB=2 rho=2.186 rX/rB=2.28 tau=4.074
+AgBiO3       lab=-1 X=O  nA=1 nB=5 rho=1.684 rX/rB=1.84 tau=4.073
+CsPbI3       lab=+1 X=I  nA=1 nB=2 rho=1.580 rX/rB=1.85 tau=4.303
+CsFeCl3      lab=-1 X=Cl nA=1 nB=2 rho=2.410 rX/rB=2.32 tau=4.060
+TlSbO3       lab=-1 X=O  nA=1 nB=5 rho=2.833 rX/rB=2.33 tau=4.054
+KSbO3        lab=-1 X=O  nA=1 nB=5 rho=2.733 rX/rB=2.33 tau=4.052
+NaIO3        lab=+1 X=O  nA=1 nB=5 rho=1.463 rX/rB=1.47 tau=4.318
+CsVCl3       lab=-1 X=Cl nA=1 nB=2 rho=2.380 rX/rB=2.29 tau=4.036
+BaLiCl3      lab=-1 X=Cl nA=2 nB=1 rho=2.118 rX/rB=2.38 tau=4.026
+CsCrCl3      lab=-1 X=Cl nA=1 nB=2 rho=2.350 rX/rB=2.26 tau=4.013
+BaCrO3       lab=-1 X=O  nA=2 nB=4 rho=2.927 rX/rB=2.55 tau=3.996
+RbSrF3       lab=-1 X=F  nA=1 nB=2 rho=1.458 rX/rB=1.13 tau=3.995
+BaTeO3       lab=-1 X=O  nA=2 nB=4 rho=1.660 rX/rB=1.44 tau=3.995
+RbTmI3       lab=+1 X=I  nA=1 nB=2 rho=1.670 rX/rB=2.14 tau=4.393
+TlVO3        lab=-1 X=O  nA=3 nB=3 rho=1.531 rX/rB=2.19 tau=3.969
+CaLiF3       lab=-1 X=F  nA=2 nB=1 rho=1.763 rX/rB=1.75 tau=3.968
+CeTiO3       lab=+1 X=O  nA=4 nB=2 rho=1.326 rX/rB=1.63 tau=4.440
+RbDyI3       lab=+1 X=I  nA=1 nB=2 rho=1.607 rX/rB=2.06 tau=4.443
+CsNbO3       lab=-1 X=O  nA=1 nB=5 rho=2.937 rX/rB=2.19 tau=3.914
+YScO3        lab=+1 X=O  nA=3 nB=3 rho=1.459 rX/rB=1.89 tau=4.473
+DyScO3       lab=+1 X=O  nA=3 nB=3 rho=1.459 rX/rB=1.89 tau=4.473
+NaBiO3       lab=-1 X=O  nA=1 nB=5 rho=1.829 rX/rB=1.84 tau=3.871
+BaRuO3       lab=-1 X=O  nA=2 nB=4 rho=2.597 rX/rB=2.26 tau=3.700
+KBiO3        lab=-1 X=O  nA=1 nB=5 rho=2.158 rX/rB=1.84 tau=3.648
+PbLiF3       lab=-1 X=F  nA=2 nB=1 rho=1.961 rX/rB=1.75 tau=3.574
+CsBeF3       lab=+1 X=F  nA=1 nB=2 rho=4.178 rX/rB=2.96 tau=4.878
+CaUO3        lab=+1 X=O  nA=2 nB=4 rho=1.506 rX/rB=1.57 tau=4.932
+CsMnF3       lab=-1 X=F  nA=1 nB=2 rho=2.265 rX/rB=1.60 tau=3.373
+CaSiO3       lab=+1 X=O  nA=2 nB=4 rho=3.350 rX/rB=3.50 tau=5.042
+MgSiO3       lab=+1 X=O  nA=2 nB=4 rho=2.225 rX/rB=3.50 tau=5.064
+LaTlO3       lab=-1 X=O  nA=3 nB=3 rho=1.545 rX/rB=1.59 tau=3.241
+PrLuO3       lab=+1 X=O  nA=3 nB=3 rho=1.372 rX/rB=1.63 tau=5.640
+ScCrO3       lab=+1 X=O  nA=3 nB=3 rho=1.403 rX/rB=2.26 tau=5.684
+PrYbO3       lab=+1 X=O  nA=3 nB=3 rho=1.356 rX/rB=1.61 tau=5.960
+PuVO3        lab=+1 X=O  nA=4 nB=2 rho=1.215 rX/rB=1.77 tau=10.712
+AmVO3        lab=+1 X=O  nA=4 nB=2 rho=1.203 rX/rB=1.77 tau=11.853
+PuCrO3       lab=+1 X=O  nA=4 nB=2 rho=1.200 rX/rB=1.75 tau=12.077
