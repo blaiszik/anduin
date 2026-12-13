@@ -2,7 +2,7 @@
 
 Moves: add, drop, swap site, change grade. Infeasible proposals are rejected
 (the chain only ever holds feasible designs). Objective: worst-regime share.
-Usage: python anneal.py SEED SECONDS OUT_JSON
+Usage: python anneal.py SEED SECONDS OUT_JSON [START_DESIGN_JSON]
 """
 import json
 import math
@@ -32,6 +32,8 @@ def obj(d):
 
 # feasible start: one gauge close to the mouth
 start = [(0, "A")]
+if len(sys.argv) > 4:
+    start = [(g["site"], g["grade"]) for g in json.load(open(sys.argv[4]))["gauges"]]
 cur = start
 cur_v = obj(cur)
 best, best_v = list(cur), cur_v
@@ -72,7 +74,7 @@ while True:
 res = m.evaluate(best)
 design = {
     "author": "metropolis",
-    "method": f"simulated annealing (add/drop/swap/grade), seed {seed}, {seconds:g}s, {it} proposals",
+    "method": f"simulated annealing (add/drop/swap/grade), seed {seed}, {seconds:g}s, {it} proposals" + (f", warm start {sys.argv[4]}" if len(sys.argv) > 4 else ""),
     "gauges": [{"site": int(s), "grade": g} for s, g in sorted(best)],
 }
 Path(out).write_text(json.dumps(design, indent=1) + "\n")

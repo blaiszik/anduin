@@ -1,0 +1,62 @@
+{
+ "author": "metropolis",
+ "method": "simulated annealing (add/drop/swap/grade), seed 4, 80s, 2736848 proposals, warm start solutions/dantzig-constructive.json",
+ "gauges": [
+  {
+   "site": 2,
+   "grade": "B"
+  },
+  {
+   "site": 5,
+   "grade": "C"
+  },
+  {
+   "site": 12,
+   "grade": "B"
+  },
+  {
+   "site": 17,
+   "grade": "B"
+  },
+  {
+   "site": 21,
+   "grade": "C"
+  },
+  {
+   "site": 26,
+   "grade": "C"
+  },
+  {
+   "site": 32,
+   "grade": "B"
+  },
+  {
+   "site": 45,
+   "grade": "B"
+  },
+  {
+   "site": 50,
+   "grade": "C"
+  },
+  {
+   "site": 57,
+   "grade": "C"
+  },
+  {
+   "site": 64,
+   "grade": "B"
+  },
+  {
+   "site": 70,
+   "grade": "B"
+  },
+  {
+   "site": 78,
+   "grade": "B"
+  },
+  {
+   "site": 87,
+   "grade": "B"
+  }
+ ]
+}
