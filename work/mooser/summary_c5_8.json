@@ -1,0 +1,1815 @@
+{
+  "engines": {
+    "templates_s2": {
+      "elapsed_sec": 197.61,
+      "n_evaluated_by_c": {
+        "5": 1110288,
+        "6": 3069984,
+        "7": 4648256,
+        "8": 4451456
+      }
+    },
+    "beam": {
+      "elapsed_sec": 61.01,
+      "n_evaluated_by_c": {
+        "5": 543000,
+        "6": 552447,
+        "7": 772913,
+        "8": 775519
+      }
+    },
+    "dimensionless": {
+      "elapsed_sec": 101.23,
+      "n_evaluated_by_c": {
+        "5": 192945,
+        "6": 711201,
+        "7": 1924743,
+        "8": 3794436
+      }
+    }
+  },
+  "total_evals_by_c": {
+    "5": 1846233,
+    "6": 4333632,
+    "7": 7345912,
+    "8": 9021411
+  },
+  "global_distinct_ties_c5_8": {
+    "all_full_pred_bits": 223,
+    "all_cv_maj_bits": 222,
+    "finite_full_pred_bits": 223,
+    "dimensionless_full_pred_bits": 46
+  },
+  "preregistered_train_only": {
+    "5": {
+      "unrestricted_best_icv": {
+        "expression": "((rB*rB)-(rA-(rX**(rB**(-rA)))))",
+        "complexity": 5,
+        "inputs": "radii+charges",
+        "threshold": 1.1461861315911832,
+        "side": "<",
+        "n_not_finite": 0,
+        "full": 0.8923611111111112,
+        "split": 0.9137931034482759,
+        "cv": 0.8875,
+        "cv_lo": 0.8605902777777779,
+        "cv_hi": 0.9133702256944445,
+        "loao": 0.6999704459348971,
+        "loao_by_anion": {
+          "O": {
+            "n": 369,
+            "balanced_accuracy": 0.837433929020891,
+            "accuracy": 0.8726287262872628
+          },
+          "F": {
+            "n": 66,
+            "balanced_accuracy": 0.5568627450980392,
+            "accuracy": 0.7878787878787878
+          },
+          "Cl": {
+            "n": 71,
+            "balanced_accuracy": 0.8055555555555556,
+            "accuracy": 0.9014084507042254
+          },
+          "Br": {
+            "n": 27,
+            "balanced_accuracy": 0.8,
+            "accuracy": 0.9259259259259259
+          },
+          "I": {
+            "n": 43,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.8372093023255814
+          }
+        },
+        "vs_tau": {
+          "only_this_right": 21,
+          "only_other_right": 38,
+          "p": 0.036343179957053884
+        },
+        "full_pred_bits": "01fd77bff00000419bdc0dc04240023f1ef8ff11f013600001fac1ffb2d800ba5fffffffffd94ddff033d8000baeffc0714d63ff28ffafc7776f037d03f7e2002ffe7ffc7cf2fffe",
+        "cv_maj_bits": "01fd76beb00000419bdc0dc04240023f1ef8ff11f013600001fac1ffb2d800ba5fffffffffd94ddff033d8000baeffc0714d63ff28ffafc7776f037d03f7e2002ffe7ffc7cf2fffe",
+        "train_acc": 0.8869565217391304,
+        "inner_cv": 0.8826086956521738,
+        "train_loao": 0.7147860072153186,
+        "dimensionless": false,
+        "unit_order_invariant": false,
+        "uses_charges": false,
+        "engines": [
+          "beam"
+        ]
+      },
+      "unrestricted_best_trloao": {
+        "expression": "(rA/rB+(rX-(log(rA-rB))))",
+        "complexity": 5,
+        "inputs": "radii+charges",
+        "threshold": 4.063952141366176,
+        "side": "<",
+        "n_not_finite": 0,
+        "full": 0.8888888888888888,
+        "split": 0.8879310344827587,
+        "cv": 0.8840277777777779,
+        "cv_lo": 0.8567686631944444,
+        "cv_hi": 0.9091167534722224,
+        "loao": 0.7713417244107115,
+        "loao_by_anion": {
+          "O": {
+            "n": 369,
+            "balanced_accuracy": 0.9058016612131891,
+            "accuracy": 0.907859078590786
+          },
+          "F": {
+            "n": 66,
+            "balanced_accuracy": 0.6235294117647059,
+            "accuracy": 0.8181818181818182
+          },
+          "Cl": {
+            "n": 71,
+            "balanced_accuracy": 0.850104821802935,
+            "accuracy": 0.8309859154929577
+          },
+          "Br": {
+            "n": 27,
+            "balanced_accuracy": 0.9772727272727273,
+            "accuracy": 0.9629629629629629
+          },
+          "I": {
+            "n": 43,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.8372093023255814
+          }
+        },
+        "vs_tau": {
+          "only_this_right": 25,
+          "only_other_right": 43,
+          "p": 0.038460053348927506
+        },
+        "full_pred_bits": "01fd658ff0000864dbd40dc0524002bf1efafe11f0336d411dfac1ffb2d800385fffffe5ffd94ddff033d8000ba6ffc0714d62ff28ffaec7776f037d8137e2532ffe3ffc7cf2fffe",
+        "cv_maj_bits": "01fd658bf0000864dbd40dc0524002bf1efafe11f03369411dfac1ffb2d800385fffffe5ffd94ddff033d8000ba6ffc0714d62ff28ffaec7776f037d8137e2532ffe3ffc7cf2fffe",
+        "train_acc": 0.8891304347826087,
+        "inner_cv": 0.8821739130434783,
+        "train_loao": 0.7727428939863648,
+        "dimensionless": false,
+        "unit_order_invariant": false,
+        "uses_charges": false,
+        "engines": [
+          "templates_s2"
+        ]
+      },
+      "dimless_best_icv": {
+        "expression": "(rX/rB+( (rB/(rA-rB))/-nX ))",
+        "complexity": 5,
+        "inputs": "radii+charges",
+        "threshold": 3.1752506265664158,
+        "side": "<",
+        "n_not_finite": 0,
+        "full": 0.8784722222222222,
+        "split": 0.8793103448275862,
+        "cv": 0.8716145833333334,
+        "cv_lo": 0.8423567708333334,
+        "cv_hi": 0.896443142361111,
+        "loao": 0.7000376224971872,
+        "loao_by_anion": {
+          "O": {
+            "n": 369,
+            "balanced_accuracy": 0.8060816763151271,
+            "accuracy": 0.8482384823848238
+          },
+          "F": {
+            "n": 66,
+            "balanced_accuracy": 0.8372549019607842,
+            "accuracy": 0.8939393939393939
+          },
+          "Cl": {
+            "n": 71,
+            "balanced_accuracy": 0.7023060796645703,
+            "accuracy": 0.7746478873239436
+          },
+          "Br": {
+            "n": 27,
+            "balanced_accuracy": 0.6545454545454545,
+            "accuracy": 0.8148148148148148
+          },
+          "I": {
+            "n": 43,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.8372093023255814
+          }
+        },
+        "vs_tau": {
+          "only_this_right": 11,
+          "only_other_right": 36,
+          "p": 0.000346001140314911
+        },
+        "full_pred_bits": "01d577bff00000433fdc0dc04320021d1ef8f715f12f520101fac9ffb2d800fa5fffffe5f4d94ddff0f3d8000bafffc0714f63ff2affbfc7776f03fd03f7ed022ffe3ffc7c72fffe",
+        "cv_maj_bits": "01d577bff00000433fdc0dc04320021d1ef8f715f32f520101fac9ffb2d800fa5fffffe5f4d94ddff0f7d8000bafffc0714f63ff2affbfc7776f03fd03f7ed022ffe3ffc7cf2fffe",
+        "train_acc": 0.8760869565217392,
+        "inner_cv": 0.8691304347826087,
+        "train_loao": 0.7129403743964504,
+        "dimensionless": true,
+        "unit_order_invariant": true,
+        "uses_charges": true,
+        "engines": [
+          "dimensionless"
+        ]
+      },
+      "dimless_best_trloao": {
+        "expression": "(rX/rB+( (rB/(rA-rB))/-nX ))",
+        "complexity": 5,
+        "inputs": "radii+charges",
+        "threshold": 3.1752506265664158,
+        "side": "<",
+        "n_not_finite": 0,
+        "full": 0.8784722222222222,
+        "split": 0.8793103448275862,
+        "cv": 0.8716145833333334,
+        "cv_lo": 0.8423567708333334,
+        "cv_hi": 0.896443142361111,
+        "loao": 0.7000376224971872,
+        "loao_by_anion": {
+          "O": {
+            "n": 369,
+            "balanced_accuracy": 0.8060816763151271,
+            "accuracy": 0.8482384823848238
+          },
+          "F": {
+            "n": 66,
+            "balanced_accuracy": 0.8372549019607842,
+            "accuracy": 0.8939393939393939
+          },
+          "Cl": {
+            "n": 71,
+            "balanced_accuracy": 0.7023060796645703,
+            "accuracy": 0.7746478873239436
+          },
+          "Br": {
+            "n": 27,
+            "balanced_accuracy": 0.6545454545454545,
+            "accuracy": 0.8148148148148148
+          },
+          "I": {
+            "n": 43,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.8372093023255814
+          }
+        },
+        "vs_tau": {
+          "only_this_right": 11,
+          "only_other_right": 36,
+          "p": 0.000346001140314911
+        },
+        "full_pred_bits": "01d577bff00000433fdc0dc04320021d1ef8f715f12f520101fac9ffb2d800fa5fffffe5f4d94ddff0f3d8000bafffc0714f63ff2affbfc7776f03fd03f7ed022ffe3ffc7c72fffe",
+        "cv_maj_bits": "01d577bff00000433fdc0dc04320021d1ef8f715f32f520101fac9ffb2d800fa5fffffe5f4d94ddff0f7d8000bafffc0714f63ff2affbfc7776f03fd03f7ed022ffe3ffc7cf2fffe",
+        "train_acc": 0.8760869565217392,
+        "inner_cv": 0.8691304347826087,
+        "train_loao": 0.7129403743964504,
+        "dimensionless": true,
+        "unit_order_invariant": true,
+        "uses_charges": true,
+        "engines": [
+          "dimensionless"
+        ]
+      }
+    },
+    "6": {
+      "unrestricted_best_icv": {
+        "expression": "((rB/rX)+(rB-(rA-(rX**(rB**(-rA))))))",
+        "complexity": 6,
+        "inputs": "radii+charges",
+        "threshold": 1.8005831790177889,
+        "side": "<",
+        "n_not_finite": 0,
+        "full": 0.9045138888888888,
+        "split": 0.9137931034482759,
+        "cv": 0.9002604166666668,
+        "cv_lo": 0.8746506076388889,
+        "cv_hi": 0.923708767361111,
+        "loao": 0.7939080041966913,
+        "loao_by_anion": {
+          "O": {
+            "n": 369,
+            "balanced_accuracy": 0.8159451296249686,
+            "accuracy": 0.7967479674796748
+          },
+          "F": {
+            "n": 66,
+            "balanced_accuracy": 0.6568627450980392,
+            "accuracy": 0.8333333333333334
+          },
+          "Cl": {
+            "n": 71,
+            "balanced_accuracy": 0.7762054507337526,
+            "accuracy": 0.8028169014084507
+          },
+          "Br": {
+            "n": 27,
+            "balanced_accuracy": 0.8772727272727273,
+            "accuracy": 0.9259259259259259
+          },
+          "I": {
+            "n": 43,
+            "balanced_accuracy": 0.8432539682539683,
+            "accuracy": 0.9302325581395349
+          }
+        },
+        "vs_tau": {
+          "only_this_right": 22,
+          "only_other_right": 31,
+          "p": 0.27167916606550335
+        },
+        "full_pred_bits": "01fd77bff00008659bdc0dc0524002bf1efaff11f01368401dfac9ffb2f875ba5fffffe5ffd94ddff0f3d8000baeffc0714f63ff28ffafc7772f037d83f762502ffe3ffc7c72fffe",
+        "cv_maj_bits": "01fd77bff00008659bdc0dc0424002bf1efaff11f01368401dfac9ffb2f875ba5fffffe5ffd94ddff0f3d8000baeffc0714f63ff28ffafc7776f037d83f762502ffe3ffc7c72fffe",
+        "train_acc": 0.9021739130434783,
+        "inner_cv": 0.8969565217391304,
+        "train_loao": 0.790943220577178,
+        "dimensionless": false,
+        "unit_order_invariant": false,
+        "uses_charges": false,
+        "engines": [
+          "beam"
+        ]
+      },
+      "unrestricted_best_trloao": {
+        "expression": "((rX-exp(rB))+(rA-(rX**(rB**(-rA)))))",
+        "complexity": 6,
+        "inputs": "radii+charges",
+        "threshold": -1.1918580389981388,
+        "side": ">",
+        "n_not_finite": 0,
+        "full": 0.8923611111111112,
+        "split": 0.9051724137931034,
+        "cv": 0.8879340277777779,
+        "cv_lo": 0.8620659722222223,
+        "cv_hi": 0.9126736111111112,
+        "loao": 0.8506900880882051,
+        "loao_by_anion": {
+          "O": {
+            "n": 369,
+            "balanced_accuracy": 0.7307450289453813,
+            "accuracy": 0.6802168021680217
+          },
+          "F": {
+            "n": 66,
+            "balanced_accuracy": 0.8274509803921568,
+            "accuracy": 0.8787878787878788
+          },
+          "Cl": {
+            "n": 71,
+            "balanced_accuracy": 0.9528301886792453,
+            "accuracy": 0.9295774647887324
+          },
+          "Br": {
+            "n": 27,
+            "balanced_accuracy": 0.9090909090909092,
+            "accuracy": 0.8518518518518519
+          },
+          "I": {
+            "n": 43,
+            "balanced_accuracy": 0.8333333333333333,
+            "accuracy": 0.7209302325581395
+          }
+        },
+        "vs_tau": {
+          "only_this_right": 13,
+          "only_other_right": 29,
+          "p": 0.019520472782460274
+        },
+        "full_pred_bits": "01f577bff00002451bdc05c0536202bdbefaf7b0613b770101fac9ffb2f87dba7fffffe5f4d94ddff0f3c8835baeffc0514f63ff28ff2f85772f037d83f762022fe61ffd7d72fffa",
+        "cv_maj_bits": "01f577bff00002451bdc05c0536202bdbefaf7b0613b770101fac9ffb2f87dba7fffffe5f4d94ddff0f3c8835bafffc0514f63ff28ff2f85776f037d83f762022fe61ffd7d72fffa",
+        "train_acc": 0.8891304347826087,
+        "inner_cv": 0.8821739130434783,
+        "train_loao": 0.8559996052763698,
+        "dimensionless": false,
+        "unit_order_invariant": false,
+        "uses_charges": false,
+        "engines": [
+          "beam"
+        ]
+      },
+      "dimless_best_icv": {
+        "expression": "(rX/rB-((nA-(rX/(rA-rB)))/nB))",
+        "complexity": 6,
+        "inputs": "radii+charges",
+        "threshold": 2.5953451728215877,
+        "side": "<",
+        "n_not_finite": 0,
+        "full": 0.9027777777777778,
+        "split": 0.9310344827586207,
+        "cv": 0.8983506944444445,
+        "cv_lo": 0.8728146701388889,
+        "cv_hi": 0.9229166666666665,
+        "loao": 0.7288778864096741,
+        "loao_by_anion": {
+          "O": {
+            "n": 369,
+            "balanced_accuracy": 0.8863736471180468,
+            "accuracy": 0.907859078590786
+          },
+          "F": {
+            "n": 66,
+            "balanced_accuracy": 0.6901960784313725,
+            "accuracy": 0.8484848484848485
+          },
+          "Cl": {
+            "n": 71,
+            "balanced_accuracy": 0.7678197064989518,
+            "accuracy": 0.8450704225352113
+          },
+          "Br": {
+            "n": 27,
+            "balanced_accuracy": 0.8,
+            "accuracy": 0.9259259259259259
+          },
+          "I": {
+            "n": 43,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.8372093023255814
+          }
+        },
+        "vs_tau": {
+          "only_this_right": 15,
+          "only_other_right": 26,
+          "p": 0.11727520595741225
+        },
+        "full_pred_bits": "01f567bff000006bbfdc0dc00240023f1ef8bf11f013600001fac9ffb2d800ba5fffffe5ffd94ddff0f3d8000baeffc0714b62ff28ffafc7776f037d83f7e2002ffe3ffc7cf2fffe",
+        "cv_maj_bits": "01f567bff000006bbfdc0dc00240023f1ef8bf11f113700001fac9ffb2d800fa5fffffe5ffd94ddff0f3d8000baeffc0714b62ff28ffafc7776f037d83f7e2002ffe3ffc7cf2fffe",
+        "train_acc": 0.8956521739130435,
+        "inner_cv": 0.8917391304347827,
+        "train_loao": 0.722573844746519,
+        "dimensionless": true,
+        "unit_order_invariant": true,
+        "uses_charges": true,
+        "engines": [
+          "dimensionless"
+        ]
+      },
+      "dimless_best_trloao": {
+        "expression": "(rX/rB-((nA-(rA/(rA-rB)))/nB))",
+        "complexity": 6,
+        "inputs": "radii+charges",
+        "threshold": 2.598047694586916,
+        "side": "<",
+        "n_not_finite": 0,
+        "full": 0.8923611111111112,
+        "split": 0.9137931034482759,
+        "cv": 0.8879340277777779,
+        "cv_lo": 0.861017795138889,
+        "cv_hi": 0.9131966145833333,
+        "loao": 0.7490695053808976,
+        "loao_by_anion": {
+          "O": {
+            "n": 369,
+            "balanced_accuracy": 0.8672917191039516,
+            "accuracy": 0.8970189701897019
+          },
+          "F": {
+            "n": 66,
+            "balanced_accuracy": 0.7235294117647059,
+            "accuracy": 0.8636363636363636
+          },
+          "Cl": {
+            "n": 71,
+            "balanced_accuracy": 0.7772536687631028,
+            "accuracy": 0.8591549295774648
+          },
+          "Br": {
+            "n": 27,
+            "balanced_accuracy": 0.8772727272727273,
+            "accuracy": 0.9259259259259259
+          },
+          "I": {
+            "n": 43,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.8372093023255814
+          }
+        },
+        "vs_tau": {
+          "only_this_right": 18,
+          "only_other_right": 35,
+          "p": 0.027008317653722358
+        },
+        "full_pred_bits": "01f567bff000004fbfdc0dc0424002bd1efaff11f013600801facfffb6d800ba5fffffe5ffdb4ffff0f3f8000faeffc0714b62ff28ffefc77fff877d83f7e2002ffe7ffc7cf2ffff",
+        "cv_maj_bits": "01f567bff000004fbfdc0dc04240023d1ef8ff11f013600801facfffb6d800ba5fffffe5ffdb4ffff0f3f8000faeffc0714b62ff28ffafc77fff877d83f7e2002ffe7ffc7cf2ffff",
+        "train_acc": 0.8869565217391304,
+        "inner_cv": 0.8808695652173913,
+        "train_loao": 0.749574104074212,
+        "dimensionless": true,
+        "unit_order_invariant": true,
+        "uses_charges": true,
+        "engines": [
+          "dimensionless"
+        ]
+      }
+    },
+    "7": {
+      "unrestricted_best_icv": {
+        "expression": "(((rB/rA)**rX)-((rB+(rX**(-rA)))**(rB**(-rB))))",
+        "complexity": 7,
+        "inputs": "radii+charges",
+        "threshold": -0.9549050696116784,
+        "side": "<",
+        "n_not_finite": 0,
+        "full": 0.9270833333333334,
+        "split": 0.9310344827586207,
+        "cv": 0.9223090277777777,
+        "cv_lo": 0.9000846354166665,
+        "cv_hi": 0.9432291666666668,
+        "loao": 0.8728078733151466,
+        "loao_by_anion": {
+          "O": {
+            "n": 369,
+            "balanced_accuracy": 0.8900232821545432,
+            "accuracy": 0.9105691056910569
+          },
+          "F": {
+            "n": 66,
+            "balanced_accuracy": 0.7235294117647059,
+            "accuracy": 0.8636363636363636
+          },
+          "Cl": {
+            "n": 71,
+            "balanced_accuracy": 0.9072327044025157,
+            "accuracy": 0.9436619718309859
+          },
+          "Br": {
+            "n": 27,
+            "balanced_accuracy": 1.0,
+            "accuracy": 1.0
+          },
+          "I": {
+            "n": 43,
+            "balanced_accuracy": 0.8432539682539683,
+            "accuracy": 0.9302325581395349
+          }
+        },
+        "vs_tau": {
+          "only_this_right": 24,
+          "only_other_right": 19,
+          "p": 0.542384011856484
+        },
+        "full_pred_bits": "01f577bff00000451bdc0dc0524002bf1efaff11f013610101fac9ffb2f875ba5fffffe5ffd94ddff0f3d8000baeffc0714f63ff28ffafc7772f037d83f7e2022ffe3ffc7cf2fdfe",
+        "cv_maj_bits": "01f577bff00000451bdc0dc0524002bf1efaff11f013600101fac9ffb2f875ba5fffffe5ffd94ddff0f3d8000baeffc0714f63ff28ffafc7772f037d83f7e2022ffe3ffc7cf2fdfe",
+        "train_acc": 0.9260869565217391,
+        "inner_cv": 0.9208695652173914,
+        "train_loao": 0.8712878022491933,
+        "dimensionless": false,
+        "unit_order_invariant": false,
+        "uses_charges": false,
+        "engines": [
+          "beam"
+        ]
+      },
+      "unrestricted_best_trloao": {
+        "expression": "((exp(rB)-(rA-(rX**(rB**(-rA)))))/sqrt(rX))",
+        "complexity": 7,
+        "inputs": "radii+charges",
+        "threshold": 2.1879448300385467,
+        "side": "<",
+        "n_not_finite": 0,
+        "full": 0.9114583333333334,
+        "split": 0.9224137931034483,
+        "cv": 0.9109375,
+        "cv_lo": 0.8881944444444445,
+        "cv_hi": 0.9334223090277778,
+        "loao": 0.9125085341015587,
+        "loao_by_anion": {
+          "O": {
+            "n": 369,
+            "balanced_accuracy": 0.8877265290712308,
+            "accuracy": 0.8888888888888888
+          },
+          "F": {
+            "n": 66,
+            "balanced_accuracy": 0.8274509803921568,
+            "accuracy": 0.8787878787878788
+          },
+          "Cl": {
+            "n": 71,
+            "balanced_accuracy": 0.9344863731656184,
+            "accuracy": 0.9295774647887324
+          },
+          "Br": {
+            "n": 27,
+            "balanced_accuracy": 0.9545454545454546,
+            "accuracy": 0.9259259259259259
+          },
+          "I": {
+            "n": 43,
+            "balanced_accuracy": 0.9583333333333333,
+            "accuracy": 0.9302325581395349
+          }
+        },
+        "vs_tau": {
+          "only_this_right": 15,
+          "only_other_right": 18,
+          "p": 0.7283324808813632
+        },
+        "full_pred_bits": "01f577bff00000451bdc05c0536002bd3efaf710613b710101fac9ffb2f875ba7fffffe5f4d94ddff0f3c8005baeffc0514f63ff28ff2f85772f037d83f762022fe61ffc7c72fffa",
+        "cv_maj_bits": "01f577bff00000451bdc05c0536002bd3efaf710613b710101fac9ffb2f875ba7fffffe5f4d94ddff0f3c8005baeffc0514f63ff28ff2f85772f037d83f762022fe61ffc7c72fffa",
+        "train_acc": 0.908695652173913,
+        "inner_cv": 0.9052173913043479,
+        "train_loao": 0.9138908780891027,
+        "dimensionless": false,
+        "unit_order_invariant": false,
+        "uses_charges": false,
+        "engines": [
+          "beam"
+        ]
+      },
+      "dimless_best_icv": {
+        "expression": "(-nX-(rA/rB*(rA/rX+(rX/(rA-rB)))))",
+        "complexity": 7,
+        "inputs": "radii+charges",
+        "threshold": -5.3358876856051545,
+        "side": ">",
+        "n_not_finite": 0,
+        "full": 0.9149305555555556,
+        "split": 0.9224137931034483,
+        "cv": 0.90703125,
+        "cv_lo": 0.8823784722222223,
+        "cv_hi": 0.9289930555555554,
+        "loao": 0.8014354790947598,
+        "loao_by_anion": {
+          "O": {
+            "n": 369,
+            "balanced_accuracy": 0.9061162849232318,
+            "accuracy": 0.9214092140921409
+          },
+          "F": {
+            "n": 66,
+            "balanced_accuracy": 0.6803921568627451,
+            "accuracy": 0.8333333333333334
+          },
+          "Cl": {
+            "n": 71,
+            "balanced_accuracy": 0.9433962264150944,
+            "accuracy": 0.9154929577464789
+          },
+          "Br": {
+            "n": 27,
+            "balanced_accuracy": 0.9772727272727273,
+            "accuracy": 0.9629629629629629
+          },
+          "I": {
+            "n": 43,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.8372093023255814
+          }
+        },
+        "vs_tau": {
+          "only_this_right": 19,
+          "only_other_right": 23,
+          "p": 0.6439689563703723
+        },
+        "full_pred_bits": "01f577bff00000659bdc0dc0526002bf1efaff15f0336d0109fac9ffb2e825ba5fffffe5ffd94ddff0f7d8000baeffc0714f63ff28ffafc7772f037d83f762422ffe3ffc7c76fffe",
+        "cv_maj_bits": "01f577bff00000659bdc0dc0526002bf1efaff15f0336b0109fac9ffb2e805ba5fffffe5ffd94ddff0f7d8000baeffc0714f63ff28ffafc7772f037d83f762422ffe3ffc7c76fffe",
+        "train_acc": 0.9130434782608695,
+        "inner_cv": 0.9052173913043478,
+        "train_loao": 0.8025707177921726,
+        "dimensionless": true,
+        "unit_order_invariant": true,
+        "uses_charges": true,
+        "engines": [
+          "dimensionless"
+        ]
+      },
+      "dimless_best_trloao": {
+        "expression": "(rX/rB-(rB/rX*(-nX-(rB/(rA-rB)))))",
+        "complexity": 7,
+        "inputs": "radii+charges",
+        "threshold": 2.2451410680119173,
+        "side": "<",
+        "n_not_finite": 0,
+        "full": 0.9114583333333334,
+        "split": 0.9310344827586207,
+        "cv": 0.9078993055555555,
+        "cv_lo": 0.8841992187499998,
+        "cv_hi": 0.9309895833333334,
+        "loao": 0.8494905636819619,
+        "loao_by_anion": {
+          "O": {
+            "n": 369,
+            "balanced_accuracy": 0.8878681097407501,
+            "accuracy": 0.907859078590786
+          },
+          "F": {
+            "n": 66,
+            "balanced_accuracy": 0.7568627450980392,
+            "accuracy": 0.8787878787878788
+          },
+          "Cl": {
+            "n": 71,
+            "balanced_accuracy": 0.9250524109014675,
+            "accuracy": 0.9154929577464789
+          },
+          "Br": {
+            "n": 27,
+            "balanced_accuracy": 0.9772727272727273,
+            "accuracy": 0.9629629629629629
+          },
+          "I": {
+            "n": 43,
+            "balanced_accuracy": 0.7003968253968254,
+            "accuracy": 0.8837209302325582
+          }
+        },
+        "vs_tau": {
+          "only_this_right": 14,
+          "only_other_right": 18,
+          "p": 0.5966148958541453
+        },
+        "full_pred_bits": "01f577bff00000473fdc0dc0526002bd1efaff11f13b710101fac9ffb2f875fa5fffffe5ffd94ddff0f3d8000bafffc0714f63ff28ffbfc7776f037d83f762022ffe3ffc7cf2fffe",
+        "cv_maj_bits": "01f577bff00000473fdc0dc0526002bd1efaff11f13b730101fac9ffb2f875fa5fffffe5ffd94ddff0f3d8000bafffc0714f63ff28ffbfc7776f037d83f762022ffe3ffc7cf2fffe",
+        "train_acc": 0.9065217391304348,
+        "inner_cv": 0.9043478260869564,
+        "train_loao": 0.8622218681832592,
+        "dimensionless": true,
+        "unit_order_invariant": true,
+        "uses_charges": true,
+        "engines": [
+          "dimensionless"
+        ]
+      }
+    },
+    "8": {
+      "unrestricted_best_icv": {
+        "expression": "abs((((rB/rA)**rX)-((rB+(rX**(-rA)))**(rB**(-rB)))))",
+        "complexity": 8,
+        "inputs": "radii+charges",
+        "threshold": 0.9549050696116784,
+        "side": ">",
+        "n_not_finite": 0,
+        "full": 0.9270833333333334,
+        "split": 0.9310344827586207,
+        "cv": 0.9223090277777777,
+        "cv_lo": 0.9000846354166665,
+        "cv_hi": 0.9432291666666668,
+        "loao": 0.8728078733151466,
+        "loao_by_anion": {
+          "O": {
+            "n": 369,
+            "balanced_accuracy": 0.8900232821545432,
+            "accuracy": 0.9105691056910569
+          },
+          "F": {
+            "n": 66,
+            "balanced_accuracy": 0.7235294117647059,
+            "accuracy": 0.8636363636363636
+          },
+          "Cl": {
+            "n": 71,
+            "balanced_accuracy": 0.9072327044025157,
+            "accuracy": 0.9436619718309859
+          },
+          "Br": {
+            "n": 27,
+            "balanced_accuracy": 1.0,
+            "accuracy": 1.0
+          },
+          "I": {
+            "n": 43,
+            "balanced_accuracy": 0.8432539682539683,
+            "accuracy": 0.9302325581395349
+          }
+        },
+        "vs_tau": {
+          "only_this_right": 24,
+          "only_other_right": 19,
+          "p": 0.542384011856484
+        },
+        "full_pred_bits": "01f577bff00000451bdc0dc0524002bf1efaff11f013610101fac9ffb2f875ba5fffffe5ffd94ddff0f3d8000baeffc0714f63ff28ffafc7772f037d83f7e2022ffe3ffc7cf2fdfe",
+        "cv_maj_bits": "01f577bff00000451bdc0dc0524002bf1efaff11f013600101fac9ffb2f875ba5fffffe5ffd94ddff0f3d8000baeffc0714f63ff28ffafc7772f037d83f7e2022ffe3ffc7cf2fdfe",
+        "train_acc": 0.9260869565217391,
+        "inner_cv": 0.9208695652173914,
+        "train_loao": 0.8712878022491933,
+        "dimensionless": false,
+        "unit_order_invariant": false,
+        "uses_charges": false,
+        "engines": [
+          "beam"
+        ]
+      },
+      "unrestricted_best_trloao": {
+        "expression": "(exp(-(rX))+(rX-(exp(rB)-(rA-(rX**(rB**(-rA)))))))",
+        "complexity": 8,
+        "inputs": "radii+charges",
+        "threshold": -0.9473686518426825,
+        "side": ">",
+        "n_not_finite": 0,
+        "full": 0.9097222222222222,
+        "split": 0.9137931034482759,
+        "cv": 0.9057291666666666,
+        "cv_lo": 0.8823741319444445,
+        "cv_hi": 0.9290820312500002,
+        "loao": 0.9087803420758254,
+        "loao_by_anion": {
+          "O": {
+            "n": 369,
+            "balanced_accuracy": 0.9013182733450793,
+            "accuracy": 0.907859078590786
+          },
+          "F": {
+            "n": 66,
+            "balanced_accuracy": 0.8274509803921568,
+            "accuracy": 0.8787878787878788
+          },
+          "Cl": {
+            "n": 71,
+            "balanced_accuracy": 0.9161425576519916,
+            "accuracy": 0.9295774647887324
+          },
+          "Br": {
+            "n": 27,
+            "balanced_accuracy": 0.9545454545454546,
+            "accuracy": 0.9259259259259259
+          },
+          "I": {
+            "n": 43,
+            "balanced_accuracy": 0.9444444444444444,
+            "accuracy": 0.9069767441860465
+          }
+        },
+        "vs_tau": {
+          "only_this_right": 14,
+          "only_other_right": 20,
+          "p": 0.39152830513194203
+        },
+        "full_pred_bits": "01f577bff00000411bdc05c0536002bd3efaf730613b710101fac9ffb2f875ba7fffffe5f4d94ddff0f3c8005baeffc0514f63ff28ff2f85772f037d83f760022fe61ffc7c72fffa",
+        "cv_maj_bits": "01f577bff00000411bdc05c0536002bd3efaf730613b710101fac9ffb2f875ba7fffffe5f4d94ddff0f3c8005bafffc0514f63ff28ff2f85776f037d83f760022fe61ffc7c72fffa",
+        "train_acc": 0.908695652173913,
+        "inner_cv": 0.9021739130434783,
+        "train_loao": 0.913901409224634,
+        "dimensionless": false,
+        "unit_order_invariant": false,
+        "uses_charges": false,
+        "engines": [
+          "beam"
+        ]
+      },
+      "dimless_best_icv": {
+        "expression": "(rX/rB-(nA*(nA-((rA/rB)/log(rA/rB)))))",
+        "complexity": 8,
+        "inputs": "radii+charges",
+        "threshold": 4.184432714898547,
+        "side": "<",
+        "n_not_finite": 0,
+        "full": 0.9166666666666666,
+        "split": 0.9396551724137931,
+        "cv": 0.9133680555555556,
+        "cv_lo": 0.8901909722222222,
+        "cv_hi": 0.9347222222222223,
+        "loao": 0.831659670408019,
+        "loao_by_anion": {
+          "O": {
+            "n": 369,
+            "balanced_accuracy": 0.9129278882456582,
+            "accuracy": 0.9186991869918699
+          },
+          "F": {
+            "n": 66,
+            "balanced_accuracy": 0.8568627450980392,
+            "accuracy": 0.9242424242424242
+          },
+          "Cl": {
+            "n": 71,
+            "balanced_accuracy": 0.9339622641509434,
+            "accuracy": 0.9014084507042254
+          },
+          "Br": {
+            "n": 27,
+            "balanced_accuracy": 0.9545454545454546,
+            "accuracy": 0.9259259259259259
+          },
+          "I": {
+            "n": 43,
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.8372093023255814
+          }
+        },
+        "vs_tau": {
+          "only_this_right": 0,
+          "only_other_right": 0,
+          "p": 1.0
+        },
+        "full_pred_bits": "01f567bff000004b3fdc05c0536002bd1edaf701f13b770101fac9ffb2f805ba5fffffe5f7d94ddff0f1c8000baeffc0514b62ff28bf2f85776f817d83f76b022ffe1ffc7c72fffa",
+        "cv_maj_bits": "01f567bff000004b3fdc05c0536002bd1edaf701f13b770101fac9ffb2f805ba5fffffe5f7d94ddff0f1c8000baeffc0514b62ff28bf2f85776f817d83f76b022ffe1ffc7c72fffa",
+        "train_acc": 0.9108695652173913,
+        "inner_cv": 0.9091304347826087,
+        "train_loao": 0.8709781366198375,
+        "dimensionless": true,
+        "unit_order_invariant": true,
+        "uses_charges": true,
+        "engines": [
+          "templates_s2",
+          "dimensionless"
+        ]
+      },
+      "dimless_best_trloao": {
+        "expression": "((rA+rX)/rB-(rB/rX*(-nX-(rX/(rA-rB)))))",
+        "complexity": 8,
+        "inputs": "radii+charges",
+        "threshold": 4.833520398066744,
+        "side": "<",
+        "n_not_finite": 0,
+        "full": 0.8975694444444444,
+        "split": 0.8879310344827587,
+        "cv": 0.8934895833333332,
+        "cv_lo": 0.8680533854166667,
+        "cv_hi": 0.9174544270833334,
+        "loao": 0.8804243996786039,
+        "loao_by_anion": {
+          "O": {
+            "n": 369,
+            "balanced_accuracy": 0.8978416813491065,
+            "accuracy": 0.8997289972899729
+          },
+          "F": {
+            "n": 66,
+            "balanced_accuracy": 0.6901960784313725,
+            "accuracy": 0.8484848484848485
+          },
+          "Cl": {
+            "n": 71,
+            "balanced_accuracy": 0.8873165618448637,
+            "accuracy": 0.8591549295774648
+          },
+          "Br": {
+            "n": 27,
+            "balanced_accuracy": 0.9545454545454546,
+            "accuracy": 0.9259259259259259
+          },
+          "I": {
+            "n": 43,
+            "balanced_accuracy": 0.9722222222222222,
+            "accuracy": 0.9534883720930233
+          }
+        },
+        "vs_tau": {
+          "only_this_right": 27,
+          "only_other_right": 41,
+          "p": 0.11425430684992328
+        },
+        "full_pred_bits": "01f56183f0000a649bdc0dc0524002bf1efafe11f01369011dfac1ffb2f875b87fffffe5ffd94ddff033d8004baeffc0714962ff28ffaec7776f037d8137e2422ffe3ffc7cf2fffe",
+        "cv_maj_bits": "01f56183f0000a649bdc0dc0524002bf1efafe11f01369011dfac1ffb2f875b87fffffe5ffd94ddff033d8005baeffc0714962ff28ffaec7776f037d8137e2532ffe3ffc7cf2fffe",
+        "train_acc": 0.9,
+        "inner_cv": 0.8969565217391304,
+        "train_loao": 0.8835529931792072,
+        "dimensionless": true,
+        "unit_order_invariant": true,
+        "uses_charges": true,
+        "engines": [
+          "dimensionless"
+        ]
+      }
+    }
+  },
+  "tie_counts_by_c": {
+    "5": {
+      "n_evaluated_search": 1846233,
+      "p05_finite": 0,
+      "p05_dimless": 0,
+      "p05_and_cv_ge_0890_finite": 0,
+      "p05_and_cv_ge_0890_dimless": 0
+    },
+    "6": {
+      "n_evaluated_search": 4333632,
+      "p05_finite": 13,
+      "p05_dimless": 3,
+      "p05_and_cv_ge_0890_finite": 8,
+      "p05_and_cv_ge_0890_dimless": 1
+    },
+    "7": {
+      "n_evaluated_search": 7345912,
+      "p05_finite": 92,
+      "p05_dimless": 15,
+      "p05_and_cv_ge_0890_finite": 69,
+      "p05_and_cv_ge_0890_dimless": 10
+    },
+    "8": {
+      "n_evaluated_search": 9021411,
+      "p05_finite": 149,
+      "p05_dimless": 39,
+      "p05_and_cv_ge_0890_finite": 137,
+      "p05_and_cv_ge_0890_dimless": 30
+    }
+  },
+  "top_distinct_ties_by_c": {
+    "5": {
+      "top_finite_by_loao": [],
+      "top_dimless_by_loao": []
+    },
+    "6": {
+      "top_finite_by_loao": [
+        {
+          "expression": "(rX-(rX*(rA/rB-(log(rA-rB)))))",
+          "complexity": 6,
+          "dimensionless": false,
+          "uses_charges": false,
+          "full": 0.8924,
+          "split": 0.8879,
+          "cv": 0.8881,
+          "loao": 0.8523,
+          "vs_tau": {
+            "only_this_right": 27,
+            "only_other_right": 43,
+            "p": 0.07223792719176259
+          }
+        },
+        {
+          "expression": "(((rB+(rX**(-rA)))**(-(rA-rB)))**(-(rX**(-rB))))",
+          "complexity": 6,
+          "dimensionless": false,
+          "uses_charges": false,
+          "full": 0.8941,
+          "split": 0.9138,
+          "cv": 0.8918,
+          "loao": 0.8378,
+          "vs_tau": {
+            "only_this_right": 21,
+            "only_other_right": 34,
+            "p": 0.10478948242660335
+          }
+        },
+        {
+          "expression": "((rB/rX)+(rB-(rA-(rX**(rB**(-rA))))))",
+          "complexity": 6,
+          "dimensionless": false,
+          "uses_charges": false,
+          "full": 0.9045,
+          "split": 0.9138,
+          "cv": 0.9003,
+          "loao": 0.7939,
+          "vs_tau": {
+            "only_this_right": 22,
+            "only_other_right": 31,
+            "p": 0.27167916606550335
+          }
+        },
+        {
+          "expression": "(rX/rB-((-nX-(rA/(rA-rB)))/nB))",
+          "complexity": 6,
+          "dimensionless": true,
+          "uses_charges": true,
+          "full": 0.8924,
+          "split": 0.931,
+          "cv": 0.8893,
+          "loao": 0.7822,
+          "vs_tau": {
+            "only_this_right": 19,
+            "only_other_right": 33,
+            "p": 0.07039422106706228
+          }
+        },
+        {
+          "expression": "(((log(rX)/rB)**(-(rA-rB)))**(-(rB**(-rB))))",
+          "complexity": 6,
+          "dimensionless": false,
+          "uses_charges": false,
+          "full": 0.8941,
+          "split": 0.9224,
+          "cv": 0.8938,
+          "loao": 0.7629,
+          "vs_tau": {
+            "only_this_right": 16,
+            "only_other_right": 29,
+            "p": 0.07245426016254441
+          }
+        },
+        {
+          "expression": "(rX/rB-((nA-(rX/(rA-rB)))/nB))",
+          "complexity": 6,
+          "dimensionless": true,
+          "uses_charges": true,
+          "full": 0.9028,
+          "split": 0.931,
+          "cv": 0.8984,
+          "loao": 0.7289,
+          "vs_tau": {
+            "only_this_right": 15,
+            "only_other_right": 26,
+            "p": 0.11727520595741225
+          }
+        },
+        {
+          "expression": "((rB**rB)+(rB-(rA-(rX**(rB**(-rA))))))",
+          "complexity": 6,
+          "dimensionless": false,
+          "uses_charges": false,
+          "full": 0.901,
+          "split": 0.9224,
+          "cv": 0.8993,
+          "loao": 0.6925,
+          "vs_tau": {
+            "only_this_right": 21,
+            "only_other_right": 31,
+            "p": 0.21160856876151612
+          }
+        },
+        {
+          "expression": "((rA+rX)/rB+( (rX/(rA-rB))/-nX ))",
+          "complexity": 6,
+          "dimensionless": true,
+          "uses_charges": true,
+          "full": 0.8958,
+          "split": 0.9224,
+          "cv": 0.8896,
+          "loao": 0.6913,
+          "vs_tau": {
+            "only_this_right": 22,
+            "only_other_right": 37,
+            "p": 0.06744461190078899
+          }
+        },
+        {
+          "expression": "(((rB**rX)-(rA-(rX**(rB**(-rA)))))**(-rB))",
+          "complexity": 6,
+          "dimensionless": false,
+          "uses_charges": false,
+          "full": 0.901,
+          "split": 0.931,
+          "cv": 0.9001,
+          "loao": 0.6811,
+          "vs_tau": {
+            "only_this_right": 22,
+            "only_other_right": 31,
+            "p": 0.27167916606550335
+          }
+        },
+        {
+          "expression": "(((rB*rB)-(rA-(rX**(rB**(-rA)))))**(-rB))",
+          "complexity": 6,
+          "dimensionless": false,
+          "uses_charges": false,
+          "full": 0.8941,
+          "split": 0.9224,
+          "cv": 0.8931,
+          "loao": 0.6189,
+          "vs_tau": {
+            "only_this_right": 21,
+            "only_other_right": 34,
+            "p": 0.10478948242660335
+          }
+        }
+      ],
+      "top_dimless_by_loao": [
+        {
+          "expression": "(rX/rB-((-nX-(rA/(rA-rB)))/nB))",
+          "complexity": 6,
+          "dimensionless": true,
+          "uses_charges": true,
+          "full": 0.8924,
+          "split": 0.931,
+          "cv": 0.8893,
+          "loao": 0.7822,
+          "vs_tau": {
+            "only_this_right": 19,
+            "only_other_right": 33,
+            "p": 0.07039422106706228
+          }
+        },
+        {
+          "expression": "(rX/rB-((nA-(rX/(rA-rB)))/nB))",
+          "complexity": 6,
+          "dimensionless": true,
+          "uses_charges": true,
+          "full": 0.9028,
+          "split": 0.931,
+          "cv": 0.8984,
+          "loao": 0.7289,
+          "vs_tau": {
+            "only_this_right": 15,
+            "only_other_right": 26,
+            "p": 0.11727520595741225
+          }
+        },
+        {
+          "expression": "((rA+rX)/rB+( (rX/(rA-rB))/-nX ))",
+          "complexity": 6,
+          "dimensionless": true,
+          "uses_charges": true,
+          "full": 0.8958,
+          "split": 0.9224,
+          "cv": 0.8896,
+          "loao": 0.6913,
+          "vs_tau": {
+            "only_this_right": 22,
+            "only_other_right": 37,
+            "p": 0.06744461190078899
+          }
+        }
+      ]
+    },
+    "7": {
+      "top_finite_by_loao": [
+        {
+          "expression": "((exp(rB)-(rA-(rX**(rB**(-rA)))))/sqrt(rX))",
+          "complexity": 7,
+          "dimensionless": false,
+          "uses_charges": false,
+          "full": 0.9115,
+          "split": 0.9224,
+          "cv": 0.9109,
+          "loao": 0.9125,
+          "vs_tau": {
+            "only_this_right": 15,
+            "only_other_right": 18,
+            "p": 0.7283324808813632
+          }
+        },
+        {
+          "expression": "((rX-(rB**nB))-((rA**(-nB))+(rX**(rB**(-rA)))))",
+          "complexity": 7,
+          "dimensionless": false,
+          "uses_charges": true,
+          "full": 0.8889,
+          "split": 0.8879,
+          "cv": 0.888,
+          "loao": 0.899,
+          "vs_tau": {
+            "only_this_right": 25,
+            "only_other_right": 41,
+            "p": 0.06401750413722564
+          }
+        },
+        {
+          "expression": "(rX-(((rA**nX)+(rX**(rB**(-rA))))**(rB**rB)))",
+          "complexity": 7,
+          "dimensionless": false,
+          "uses_charges": true,
+          "full": 0.9062,
+          "split": 0.9138,
+          "cv": 0.9031,
+          "loao": 0.8783,
+          "vs_tau": {
+            "only_this_right": 27,
+            "only_other_right": 34,
+            "p": 0.4426260049464714
+          }
+        },
+        {
+          "expression": "(((rB/rA)**rX)-((rB+(rX**(-rA)))**(rB**(-rB))))",
+          "complexity": 7,
+          "dimensionless": false,
+          "uses_charges": false,
+          "full": 0.9271,
+          "split": 0.931,
+          "cv": 0.9223,
+          "loao": 0.8728,
+          "vs_tau": {
+            "only_this_right": 24,
+            "only_other_right": 19,
+            "p": 0.542384011856484
+          }
+        },
+        {
+          "expression": "(-nX-(rX/rB+(log(rA-rB)**2)))",
+          "complexity": 7,
+          "dimensionless": false,
+          "uses_charges": true,
+          "full": 0.8924,
+          "split": 0.9138,
+          "cv": 0.8856,
+          "loao": 0.8711,
+          "vs_tau": {
+            "only_this_right": 22,
+            "only_other_right": 38,
+            "p": 0.051893895928921435
+          }
+        },
+        {
+          "expression": "((rA+rX)/rB+( ((rB/(rA-rB))**(-nX))/-nX ))",
+          "complexity": 7,
+          "dimensionless": true,
+          "uses_charges": true,
+          "full": 0.8924,
+          "split": 0.8966,
+          "cv": 0.8835,
+          "loao": 0.8656,
+          "vs_tau": {
+            "only_this_right": 21,
+            "only_other_right": 36,
+            "p": 0.0627366803558285
+          }
+        },
+        {
+          "expression": "((rX-(rB*rB))-((rA**nX)+(rX**(rB**(-rA)))))",
+          "complexity": 7,
+          "dimensionless": false,
+          "uses_charges": true,
+          "full": 0.8993,
+          "split": 0.8793,
+          "cv": 0.8957,
+          "loao": 0.8631,
+          "vs_tau": {
+            "only_this_right": 28,
+            "only_other_right": 40,
+            "p": 0.18181005453559343
+          }
+        },
+        {
+          "expression": "((exp(rB)/rX)+((rA**nX)+(rX**(rB**(-rA)))))",
+          "complexity": 7,
+          "dimensionless": false,
+          "uses_charges": true,
+          "full": 0.8941,
+          "split": 0.8707,
+          "cv": 0.8941,
+          "loao": 0.8603,
+          "vs_tau": {
+            "only_this_right": 28,
+            "only_other_right": 41,
+            "p": 0.14803218069275836
+          }
+        },
+        {
+          "expression": "((exp(rB)/rX)+((rA**(-nA))+(rX**(rB**(-rA)))))",
+          "complexity": 7,
+          "dimensionless": false,
+          "uses_charges": true,
+          "full": 0.8993,
+          "split": 0.8534,
+          "cv": 0.8993,
+          "loao": 0.8554,
+          "vs_tau": {
+            "only_this_right": 31,
+            "only_other_right": 41,
+            "p": 0.28878428041410487
+          }
+        },
+        {
+          "expression": "((rX**(-rA))+(exp(rB)-(rA-(rX**(rB**(-rA))))))",
+          "complexity": 7,
+          "dimensionless": false,
+          "uses_charges": false,
+          "full": 0.9062,
+          "split": 0.9397,
+          "cv": 0.9034,
+          "loao": 0.8529,
+          "vs_tau": {
+            "only_this_right": 11,
+            "only_other_right": 17,
+            "p": 0.34492845088243484
+          }
+        }
+      ],
+      "top_dimless_by_loao": [
+        {
+          "expression": "((rA+rX)/rB+( ((rB/(rA-rB))**(-nX))/-nX ))",
+          "complexity": 7,
+          "dimensionless": true,
+          "uses_charges": true,
+          "full": 0.8924,
+          "split": 0.8966,
+          "cv": 0.8835,
+          "loao": 0.8656,
+          "vs_tau": {
+            "only_this_right": 21,
+            "only_other_right": 36,
+            "p": 0.0627366803558285
+          }
+        },
+        {
+          "expression": "(rX/rB-(rB/rX*(-nX-(rB/(rA-rB)))))",
+          "complexity": 7,
+          "dimensionless": true,
+          "uses_charges": true,
+          "full": 0.9115,
+          "split": 0.931,
+          "cv": 0.9079,
+          "loao": 0.8495,
+          "vs_tau": {
+            "only_this_right": 14,
+            "only_other_right": 18,
+            "p": 0.5966148958541453
+          }
+        },
+        {
+          "expression": "(rX/rB-(rB/rX*(-nX-(rA/(rA-rB)))))",
+          "complexity": 7,
+          "dimensionless": true,
+          "uses_charges": true,
+          "full": 0.9045,
+          "split": 0.931,
+          "cv": 0.8988,
+          "loao": 0.8195,
+          "vs_tau": {
+            "only_this_right": 11,
+            "only_other_right": 22,
+            "p": 0.08014331245794892
+          }
+        },
+        {
+          "expression": "(-nX-(rA/rB*(rA/rX+(rX/(rA-rB)))))",
+          "complexity": 7,
+          "dimensionless": true,
+          "uses_charges": true,
+          "full": 0.9149,
+          "split": 0.9224,
+          "cv": 0.907,
+          "loao": 0.8014,
+          "vs_tau": {
+            "only_this_right": 19,
+            "only_other_right": 23,
+            "p": 0.6439689563703723
+          }
+        },
+        {
+          "expression": "(nA-(rA/rB*(nA/(-nX)+(rX/(rA-rB)))))",
+          "complexity": 7,
+          "dimensionless": true,
+          "uses_charges": true,
+          "full": 0.901,
+          "split": 0.931,
+          "cv": 0.8948,
+          "loao": 0.7849,
+          "vs_tau": {
+            "only_this_right": 20,
+            "only_other_right": 32,
+            "p": 0.12634707581392135
+          }
+        },
+        {
+          "expression": "((rX-rB)/rB-((-nX-(rA/(rA-rB)))/nB))",
+          "complexity": 7,
+          "dimensionless": true,
+          "uses_charges": true,
+          "full": 0.8924,
+          "split": 0.931,
+          "cv": 0.8893,
+          "loao": 0.7822,
+          "vs_tau": {
+            "only_this_right": 19,
+            "only_other_right": 33,
+            "p": 0.07039422106706228
+          }
+        },
+        {
+          "expression": "(rX/rB-(nA/nB*(-nX-(rB/(rA-rB)))))",
+          "complexity": 7,
+          "dimensionless": true,
+          "uses_charges": true,
+          "full": 0.9115,
+          "split": 0.9397,
+          "cv": 0.9085,
+          "loao": 0.7752,
+          "vs_tau": {
+            "only_this_right": 17,
+            "only_other_right": 20,
+            "p": 0.7428293587290682
+          }
+        },
+        {
+          "expression": "(rX/rB-((-nX-(rA/(rA-rB)))/2))",
+          "complexity": 7,
+          "dimensionless": true,
+          "uses_charges": true,
+          "full": 0.8976,
+          "split": 0.9224,
+          "cv": 0.8929,
+          "loao": 0.775,
+          "vs_tau": {
+            "only_this_right": 18,
+            "only_other_right": 29,
+            "p": 0.14386508844054902
+          }
+        },
+        {
+          "expression": "(rX/rB-(rB/rA*(-nX-(rB/(rA-rB)))))",
+          "complexity": 7,
+          "dimensionless": true,
+          "uses_charges": true,
+          "full": 0.908,
+          "split": 0.931,
+          "cv": 0.8988,
+          "loao": 0.7693,
+          "vs_tau": {
+            "only_this_right": 13,
+            "only_other_right": 26,
+            "p": 0.05325191409792751
+          }
+        },
+        {
+          "expression": "(rX/rB-(rB/rA*(-nX-(rA/(rA-rB)))))",
+          "complexity": 7,
+          "dimensionless": true,
+          "uses_charges": true,
+          "full": 0.8976,
+          "split": 0.9138,
+          "cv": 0.891,
+          "loao": 0.7659,
+          "vs_tau": {
+            "only_this_right": 11,
+            "only_other_right": 22,
+            "p": 0.08014331245794892
+          }
+        }
+      ]
+    },
+    "8": {
+      "top_finite_by_loao": [
+        {
+          "expression": "abs(((exp(rB)-(rA-(rX**(rB**(-rA)))))/sqrt(rX)))",
+          "complexity": 8,
+          "dimensionless": false,
+          "uses_charges": false,
+          "full": 0.9115,
+          "split": 0.9224,
+          "cv": 0.9109,
+          "loao": 0.9125,
+          "vs_tau": {
+            "only_this_right": 15,
+            "only_other_right": 18,
+            "p": 0.7283324808813632
+          }
+        },
+        {
+          "expression": "(exp(-(rX))+(rX-(exp(rB)-(rA-(rX**(rB**(-rA)))))))",
+          "complexity": 8,
+          "dimensionless": false,
+          "uses_charges": false,
+          "full": 0.9097,
+          "split": 0.9138,
+          "cv": 0.9057,
+          "loao": 0.9088,
+          "vs_tau": {
+            "only_this_right": 14,
+            "only_other_right": 20,
+            "p": 0.39152830513194203
+          }
+        },
+        {
+          "expression": "((((rB*rB)-(rA-(rX**(rB**(-rA)))))**(-nX))/(rX**(-nX)))",
+          "complexity": 8,
+          "dimensionless": false,
+          "uses_charges": true,
+          "full": 0.9201,
+          "split": 0.931,
+          "cv": 0.9183,
+          "loao": 0.9026,
+          "vs_tau": {
+            "only_this_right": 26,
+            "only_other_right": 25,
+            "p": 1.0
+          }
+        },
+        {
+          "expression": "((rX-(rB/nB))-(rB+((rA**nX)+(rX**(rB**(-rA))))))",
+          "complexity": 8,
+          "dimensionless": false,
+          "uses_charges": true,
+          "full": 0.8976,
+          "split": 0.8621,
+          "cv": 0.8944,
+          "loao": 0.8913,
+          "vs_tau": {
+            "only_this_right": 28,
+            "only_other_right": 40,
+            "p": 0.18181005453559343
+          }
+        },
+        {
+          "expression": "((rA+rX)/rB-(rB/rX*(-nX-(rX/(rA-rB)))))",
+          "complexity": 8,
+          "dimensionless": true,
+          "uses_charges": true,
+          "full": 0.8976,
+          "split": 0.8879,
+          "cv": 0.8935,
+          "loao": 0.8804,
+          "vs_tau": {
+            "only_this_right": 27,
+            "only_other_right": 41,
+            "p": 0.11425430684992328
+          }
+        },
+        {
+          "expression": "abs((rX-(((rA**nX)+(rX**(rB**(-rA))))**(rB**rB))))",
+          "complexity": 8,
+          "dimensionless": false,
+          "uses_charges": true,
+          "full": 0.9062,
+          "split": 0.9138,
+          "cv": 0.9031,
+          "loao": 0.8783,
+          "vs_tau": {
+            "only_this_right": 27,
+            "only_other_right": 34,
+            "p": 0.4426260049464714
+          }
+        },
+        {
+          "expression": "((((rB+(rX**(-rA)))**(-(rA-rB)))**(-(rB**(-rA))))**(-(rX-nX)))",
+          "complexity": 8,
+          "dimensionless": false,
+          "uses_charges": true,
+          "full": 0.9097,
+          "split": 0.9224,
+          "cv": 0.9036,
+          "loao": 0.8771,
+          "vs_tau": {
+            "only_this_right": 17,
+            "only_other_right": 26,
+            "p": 0.2220528201560228
+          }
+        },
+        {
+          "expression": "((log(rX)**rB)-((rB*rB)-(rA-(rX**(rB**(-rA))))))",
+          "complexity": 8,
+          "dimensionless": false,
+          "uses_charges": false,
+          "full": 0.9219,
+          "split": 0.9397,
+          "cv": 0.9207,
+          "loao": 0.8761,
+          "vs_tau": {
+            "only_this_right": 19,
+            "only_other_right": 16,
+            "p": 0.7358788008568808
+          }
+        },
+        {
+          "expression": "(rA/(rA-rB)+((rA/rB+((rX/rB)**(-nX)))/-nX))",
+          "complexity": 8,
+          "dimensionless": true,
+          "uses_charges": true,
+          "full": 0.8941,
+          "split": 0.9052,
+          "cv": 0.8872,
+          "loao": 0.8753,
+          "vs_tau": {
+            "only_this_right": 24,
+            "only_other_right": 38,
+            "p": 0.09795444051950737
+          }
+        },
+        {
+          "expression": "abs((((rB/rA)**rX)-((rB+(rX**(-rA)))**(rB**(-rB)))))",
+          "complexity": 8,
+          "dimensionless": false,
+          "uses_charges": false,
+          "full": 0.9271,
+          "split": 0.931,
+          "cv": 0.9223,
+          "loao": 0.8728,
+          "vs_tau": {
+            "only_this_right": 24,
+            "only_other_right": 19,
+            "p": 0.542384011856484
+          }
+        }
+      ],
+      "top_dimless_by_loao": [
+        {
+          "expression": "((rA+rX)/rB-(rB/rX*(-nX-(rX/(rA-rB)))))",
+          "complexity": 8,
+          "dimensionless": true,
+          "uses_charges": true,
+          "full": 0.8976,
+          "split": 0.8879,
+          "cv": 0.8935,
+          "loao": 0.8804,
+          "vs_tau": {
+            "only_this_right": 27,
+            "only_other_right": 41,
+            "p": 0.11425430684992328
+          }
+        },
+        {
+          "expression": "(rA/(rA-rB)+((rA/rB+((rX/rB)**(-nX)))/-nX))",
+          "complexity": 8,
+          "dimensionless": true,
+          "uses_charges": true,
+          "full": 0.8941,
+          "split": 0.9052,
+          "cv": 0.8872,
+          "loao": 0.8753,
+          "vs_tau": {
+            "only_this_right": 24,
+            "only_other_right": 38,
+            "p": 0.09795444051950737
+          }
+        },
+        {
+          "expression": "((rA+rX)/rB+((-nX+((rB/(rA-rB))**(-nX)))/-nX))",
+          "complexity": 8,
+          "dimensionless": true,
+          "uses_charges": true,
+          "full": 0.8924,
+          "split": 0.8966,
+          "cv": 0.8835,
+          "loao": 0.8656,
+          "vs_tau": {
+            "only_this_right": 21,
+            "only_other_right": 36,
+            "p": 0.0627366803558285
+          }
+        },
+        {
+          "expression": "(exp(rX/rB)-(4*(-nX-(rA/(rA-rB)))))",
+          "complexity": 8,
+          "dimensionless": true,
+          "uses_charges": true,
+          "full": 0.9045,
+          "split": 0.931,
+          "cv": 0.8989,
+          "loao": 0.8623,
+          "vs_tau": {
+            "only_this_right": 15,
+            "only_other_right": 25,
+            "p": 0.1538599441628321
+          }
+        },
+        {
+          "expression": "(rX/(rA-rB)-(rB/rA*(-nX-(exp(rA/rB)))))",
+          "complexity": 8,
+          "dimensionless": true,
+          "uses_charges": true,
+          "full": 0.8958,
+          "split": 0.9052,
+          "cv": 0.8882,
+          "loao": 0.8571,
+          "vs_tau": {
+            "only_this_right": 22,
+            "only_other_right": 35,
+            "p": 0.11116111910399348
+          }
+        },
+        {
+          "expression": "(rX/(rA-rB)-(-nX-((rB/(rA-rB))**(-2))))",
+          "complexity": 8,
+          "dimensionless": true,
+          "uses_charges": true,
+          "full": 0.908,
+          "split": 0.9224,
+          "cv": 0.9054,
+          "loao": 0.8566,
+          "vs_tau": {
+            "only_this_right": 22,
+            "only_other_right": 27,
+            "p": 0.5681724128491652
+          }
+        },
+        {
+          "expression": "(rX/(rA-rB)+(rA/rB*(rX/rB-(log(-nX)))))",
+          "complexity": 8,
+          "dimensionless": true,
+          "uses_charges": true,
+          "full": 0.8993,
+          "split": 0.8966,
+          "cv": 0.8938,
+          "loao": 0.8559,
+          "vs_tau": {
+            "only_this_right": 24,
+            "only_other_right": 39,
+            "p": 0.07692583360960925
+          }
+        },
+        {
+          "expression": "((rX-rB)/rB-(rB/rX*(-nX-(rB/(rA-rB)))))",
+          "complexity": 8,
+          "dimensionless": true,
+          "uses_charges": true,
+          "full": 0.9115,
+          "split": 0.931,
+          "cv": 0.9079,
+          "loao": 0.8495,
+          "vs_tau": {
+            "only_this_right": 14,
+            "only_other_right": 18,
+            "p": 0.5966148958541453
+          }
+        },
+        {
+          "expression": "(rX/(rA-rB)+(rX/rB*(rA/rB-(sqrt(-nX)))))",
+          "complexity": 8,
+          "dimensionless": true,
+          "uses_charges": true,
+          "full": 0.901,
+          "split": 0.9138,
+          "cv": 0.8965,
+          "loao": 0.8391,
+          "vs_tau": {
+            "only_this_right": 24,
+            "only_other_right": 35,
+            "p": 0.19252645776146274
+          }
+        },
+        {
+          "expression": "(rX/rB+( ((rB/(rA-rB))**(nA/nB))/sqrt(nA) ))",
+          "complexity": 8,
+          "dimensionless": true,
+          "uses_charges": true,
+          "full": 0.8941,
+          "split": 0.9052,
+          "cv": 0.8907,
+          "loao": 0.8366,
+          "vs_tau": {
+            "only_this_right": 15,
+            "only_other_right": 28,
+            "p": 0.0659940344557981
+          }
+        }
+      ]
+    }
+  }
+}
