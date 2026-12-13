@@ -1,0 +1,8 @@
+{
+  "track": "A",
+  "expression": "(exp(rB) - rA + rX**(rB**(-rA)))/sqrt(rX)",
+  "authors": ["Mooser"],
+  "parents": ["bartel_tau"],
+  "found_by": "Unbiased complementarity-guided bottom-up beam search (work/mooser/search_beam.py); pre-registered #1 unrestricted finite c=7 candidate by train-internal LOAO (inner_cv >= 0.88) out of 7,345,912 c=7 evaluations (772,913 beam + templates + dimensionless) strictly on train=460",
+  "rationale": "Pure radii-only (zero oxidation states), finite everywhere, complexity 7 (< tau's 8). Achieves uniform LOAO > 0.82 across all five anions (O 0.888, F 0.827, Cl 0.934, Br 0.955, I 0.958; mean 0.9125) and ties tau on CV (0.9109 vs 0.9134, p=0.73), showing that Shannon radii in Angstroms implicitly encode enough valence/anion structure to match tau without nA/nB/nX. CRITICAL CAVEAT & expected failure mode: unit-dependent (non-dimensionless) — exp(rB) and rX**(rB**(-rA)) rely on Shannon radii being in Angstroms (rB < 1 < rX), so transfer to different radius scales, large-B chalcogenides, or mixed-B double perovskites must be audited carefully."
+}

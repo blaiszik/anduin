@@ -1,0 +1,8 @@
+{
+  "track": "A",
+  "expression": "(rB/rA)**rX - (rB + rX**(-rA))**(rB**(-rB))",
+  "authors": ["Mooser"],
+  "parents": ["bartel_tau"],
+  "found_by": "Unbiased complementarity-guided bottom-up beam search (work/mooser/search_beam.py); pre-registered #1 unrestricted finite c=7 candidate by inner 5-fold CV strictly on train=460 out of 7,345,912 c=7 evaluations (772,913 beam + templates + dimensionless)",
+  "rationale": "Pure radii-only (zero oxidation states), finite everywhere, complexity 7 (< tau's 8). Pre-registered top unrestricted CV contender (full 0.9271, split 0.9310, cv 0.9223, loao 0.8728; vs tau +24/-19, p=0.54). CRITICAL CAVEAT & expected failure mode: unit-dependent (non-dimensionless) nested power tower reliant on Angstrom-scale Shannon radii (rB < 1 < rX) and selected from 7.35M candidates (selection bias expected on CV, though split=0.9310 and LOAO=0.8728 hold up well); fluoride balanced accuracy drops to 0.724 and transfer to chalcogenides/larger radii may degrade."
+}

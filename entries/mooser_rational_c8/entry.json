@@ -1,0 +1,8 @@
+{
+  "track": "A",
+  "expression": "(rA + rX)/rB + (rB/rX)*(nX + rX/(rA - rB))",
+  "authors": ["Mooser"],
+  "parents": ["bartel_tau", "wells_pauling_rational"],
+  "found_by": "Structured dimensionless grammar search (work/mooser/search_dimensionless.py); pre-registered #1 strictly dimensionless c=8 candidate by train-internal LOAO (inner_cv >= 0.88) out of 3,794,436 dimensionless c=8 evaluations strictly on train=460",
+  "rationale": "Strictly dimensionless, purely rational, log-free, constant-free, finite everywhere, complexity 8 (tau-class). Algebraically expands to rho + 1/(rho - 1) + 1/mu + mu*nX, where rho + 1/(rho - 1) is an exact rational U-shape in rho=rA/rB with minimum at rho=2.0 (directly answering Wells's Round 1 handoff for a c<=8 U-shape without logarithms). Uses only nX, stabilizes all 5 LOAO thresholds (4.834-4.853), moves CsCoCl3/CsZnCl3 to 5.227, and lifts held-out iodides to 0.972 (LOAO 0.8804). Expected failure mode: lower fluoride balanced accuracy (0.690) and slightly lower overall CV (0.8935, p=0.11 vs tau) because the U-shape minimum at rho=2.0 penalizes some large-rho fluorides/oxides."
+}

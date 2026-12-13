@@ -1,0 +1,8 @@
+{
+  "track": "A",
+  "expression": "rX/rB - (nA - rX/(rA - rB))/nB",
+  "authors": ["Mooser"],
+  "parents": ["bartel_tau"],
+  "found_by": "Structured dimensionless grammar search (work/mooser/search_dimensionless.py); pre-registered #1 strictly dimensionless c=6 candidate by inner 5-fold CV strictly on train=460 out of 711,201 dimensionless c=6 evaluations",
+  "rationale": "Lowest-complexity strictly dimensionless, purely rational, log-free, finite-everywhere descriptor found that ties bartel_tau on paired CV (complexity 6 vs tau's 8, McNemar p=0.12). Combines octahedral packing rX/rB with charge-normalized A/B separation (rX/(rA-rB) - nA)/nB. Expected failure mode: poor anion transfer on held-out iodides (0.500) and fluorides (0.690) because nB=2 halides share one nB class while rX/(rA-rB) drifts upward with anion radius."
+}

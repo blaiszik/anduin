@@ -1,0 +1,8 @@
+{
+  "track": "A",
+  "expression": "rX/rB + (rB/rX)*(nX + rB/(rA - rB))",
+  "authors": ["Mooser"],
+  "parents": ["bartel_tau"],
+  "found_by": "Structured dimensionless grammar search (work/mooser/search_dimensionless.py); pre-registered #1 strictly dimensionless c=7 candidate by train-internal LOAO (inner_cv >= 0.88) out of 1,924,743 dimensionless c=7 evaluations strictly on train=460",
+  "rationale": "Strictly scale-invariant (dimensionless), purely rational, log-free, constant-free, finite everywhere, complexity 7 (< tau's 8). In octahedral factor mu=rB/rX and cation ratio rho=rA/rB it reads 1/mu + mu*(nX + 1/(rho - 1)). Uses only anion charge nX (-2 oxides, -1 halides), avoiding A/B oxidation-state ambiguity (CeTiO3/PuVO3/PuCrO3/AmVO3) and clearing CsCoCl3/CsZnCl3 (2.302 > 2.245) while lifting held-out iodides to 0.700. Expected failure mode: lacks an upper-rho U-shape penalty at large rA/rB and slightly lags tau on fluorides (0.757 vs 0.857)."
+}
