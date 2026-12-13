@@ -1,0 +1,50 @@
+{
+  "author": "kiefer",
+  "method": "best of random feasible designs, seed 20261213, 3000000 draws",
+  "gauges": [
+    {
+      "site": 30,
+      "grade": "C"
+    },
+    {
+      "site": 60,
+      "grade": "C"
+    },
+    {
+      "site": 88,
+      "grade": "A"
+    },
+    {
+      "site": 19,
+      "grade": "A"
+    },
+    {
+      "site": 83,
+      "grade": "C"
+    },
+    {
+      "site": 14,
+      "grade": "C"
+    },
+    {
+      "site": 2,
+      "grade": "C"
+    },
+    {
+      "site": 72,
+      "grade": "B"
+    },
+    {
+      "site": 22,
+      "grade": "C"
+    },
+    {
+      "site": 42,
+      "grade": "C"
+    },
+    {
+      "site": 75,
+      "grade": "A"
+    }
+  ]
+}

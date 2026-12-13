@@ -1,0 +1,62 @@
+{
+  "author": "kiefer",
+  "method": "all-C: add sites nearest the base, grade C, keep feasible",
+  "gauges": [
+    {
+      "site": 0,
+      "grade": "C"
+    },
+    {
+      "site": 2,
+      "grade": "C"
+    },
+    {
+      "site": 3,
+      "grade": "C"
+    },
+    {
+      "site": 5,
+      "grade": "C"
+    },
+    {
+      "site": 7,
+      "grade": "C"
+    },
+    {
+      "site": 41,
+      "grade": "C"
+    },
+    {
+      "site": 9,
+      "grade": "C"
+    },
+    {
+      "site": 43,
+      "grade": "C"
+    },
+    {
+      "site": 11,
+      "grade": "C"
+    },
+    {
+      "site": 45,
+      "grade": "C"
+    },
+    {
+      "site": 13,
+      "grade": "C"
+    },
+    {
+      "site": 47,
+      "grade": "C"
+    },
+    {
+      "site": 14,
+      "grade": "C"
+    },
+    {
+      "site": 48,
+      "grade": "C"
+    }
+  ]
+}

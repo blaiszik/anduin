@@ -1,0 +1,30 @@
+{
+  "author": "kiefer",
+  "method": "marginal-gain greedy over (site, grade), feasible at every step",
+  "gauges": [
+    {
+      "site": 5,
+      "grade": "A"
+    },
+    {
+      "site": 45,
+      "grade": "A"
+    },
+    {
+      "site": 13,
+      "grade": "A"
+    },
+    {
+      "site": 19,
+      "grade": "A"
+    },
+    {
+      "site": 59,
+      "grade": "A"
+    },
+    {
+      "site": 24,
+      "grade": "A"
+    }
+  ]
+}
