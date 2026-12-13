@@ -1,0 +1,8 @@
+{
+  "track": "A",
+  "expression": "(log(rX)/rB)**(rA-rB)",
+  "authors": ["Pettifor"],
+  "parents": [],
+  "found_by": "exhaustive enumeration of radii-only {rA, rB, rX} expressions up to complexity 4 (2,919,414 raw c=4; 2,514,017 finite-only), selected as top finite-only expression on train split (460 rows)",
+  "rationale": "Representative best finite-only radii-only descriptor at complexity 4 (0 non-finite compounds). Balances small rB and large rA relative to log(rX). Significantly worse than tau on CV (p < 1e-4) and not a contender, submitted as a frontier marker on the complexity 1-4 map."
+}

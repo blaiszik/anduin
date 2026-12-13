@@ -1,0 +1,8 @@
+{
+  "track": "A",
+  "expression": "((rX/rA)-rB)/nA",
+  "authors": ["Pettifor"],
+  "parents": [],
+  "found_by": "exhaustive enumeration of tau6 {rA, rB, rX, nA, nB, nX} expressions up to complexity 3 (867,091 raw c=3; 758,083 finite-only), highlighted from top-25 finite-only train-selected list for strong LOAO transfer at complexity 3",
+  "rationale": "Simple, finite-everywhere complexity-3 descriptor that combines A-site size relative to X (rX/rA), octahedral radius (rB), and A-site oxidation state (nA). Reaches 0.9306 balanced accuracy on held-out iodides and 0.8560 on oxides (LOAO 0.7806 at complexity 3, though CV 0.8242 loses to tau at p < 1e-4). Handed to Modelers to examine physically."
+}
