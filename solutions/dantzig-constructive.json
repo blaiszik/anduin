@@ -1,0 +1,62 @@
+{
+  "author": "dantzig",
+  "method": "constructive feasible greedy (guided score, relay/spacing/budget kept), then grade/swap/add/drop first-improvement local search; best of greedy + 2 seeded noisy restarts, each with iterated local search (drop 2-3 gauges, greedy refill, local search)",
+  "gauges": [
+    {
+      "site": 26,
+      "grade": "C"
+    },
+    {
+      "site": 60,
+      "grade": "C"
+    },
+    {
+      "site": 12,
+      "grade": "B"
+    },
+    {
+      "site": 71,
+      "grade": "B"
+    },
+    {
+      "site": 19,
+      "grade": "A"
+    },
+    {
+      "site": 32,
+      "grade": "C"
+    },
+    {
+      "site": 87,
+      "grade": "B"
+    },
+    {
+      "site": 5,
+      "grade": "C"
+    },
+    {
+      "site": 67,
+      "grade": "B"
+    },
+    {
+      "site": 45,
+      "grade": "B"
+    },
+    {
+      "site": 2,
+      "grade": "B"
+    },
+    {
+      "site": 50,
+      "grade": "C"
+    },
+    {
+      "site": 21,
+      "grade": "B"
+    },
+    {
+      "site": 78,
+      "grade": "B"
+    }
+  ]
+}
