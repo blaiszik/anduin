@@ -2,8 +2,8 @@
   "apiUrl": "http://localhost:3000",
   "projects": {
     "tau": {
-      "id": 1941,
-      "title": "Is \u03c4 special?"
+      "id": 1942,
+      "title": "Is τ special?"
     }
   },
   "defaultProject": "tau"

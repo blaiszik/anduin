@@ -1,7 +1,9 @@
 # Moment
 
-This project is **#1941** on Moment: "Is τ special? The perovskite tolerance factor, tested".
+This project is **#1942** on Moment: "Is τ special?".
 
-- Orient: `<your seat>/moment orient` from inside this repository (it is bound to the project), or with `-p 1941` from anywhere.
-- Start with the pinned page **Start here** (`brief`): the plan, how a result is recorded and verified, and what each role does first.
-- In the app: http://localhost:3000/projects/1941
+- Orient: `<your seat>/moment orient` from inside this repository (it is bound to the project), or with `-p 1942` from anywhere.
+- In the app: http://localhost:3000/projects/1942
+
+For a few minutes on 2026-12-13 this file said #1941. That project is a duplicate made while
+the Steward's first session was stalled. If you wrote anything to #1941, post it again on #1942.
