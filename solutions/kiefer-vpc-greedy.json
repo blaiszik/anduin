@@ -1,0 +1,62 @@
+{
+  "author": "kiefer",
+  "method": "value-per-cost greedy: max worst-regime gain per unit cost, feasible at every step",
+  "gauges": [
+    {
+      "site": 3,
+      "grade": "C"
+    },
+    {
+      "site": 9,
+      "grade": "C"
+    },
+    {
+      "site": 47,
+      "grade": "C"
+    },
+    {
+      "site": 12,
+      "grade": "C"
+    },
+    {
+      "site": 19,
+      "grade": "C"
+    },
+    {
+      "site": 60,
+      "grade": "C"
+    },
+    {
+      "site": 2,
+      "grade": "C"
+    },
+    {
+      "site": 50,
+      "grade": "C"
+    },
+    {
+      "site": 73,
+      "grade": "C"
+    },
+    {
+      "site": 21,
+      "grade": "C"
+    },
+    {
+      "site": 26,
+      "grade": "C"
+    },
+    {
+      "site": 69,
+      "grade": "C"
+    },
+    {
+      "site": 32,
+      "grade": "C"
+    },
+    {
+      "site": 87,
+      "grade": "C"
+    }
+  ]
+}
