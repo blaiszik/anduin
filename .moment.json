@@ -1,0 +1,9 @@
+{
+  "apiUrl": "http://localhost:3000",
+  "projects": {
+    "anduin": {
+      "id": 1920
+    }
+  },
+  "defaultProject": "anduin"
+}
