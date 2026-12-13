@@ -1,0 +1,8 @@
+{
+  "track": "B",
+  "module": "model.py",
+  "authors": ["Bragg (Referee)"],
+  "parents": ["goldschmidt_t"],
+  "found_by": "chosen by hand as a reference bar; hyperparameters picked by inner CV inside fit()",
+  "rationale": "Reference bar, not a competitor: shows what the inputs allow beyond a single line (logistic_all)."
+}
