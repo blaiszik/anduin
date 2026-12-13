@@ -1,0 +1,62 @@
+{
+ "author": "metropolis",
+ "method": "simulated annealing (add/drop/swap/grade), seed 2, 80s, 2162514 proposals",
+ "gauges": [
+  {
+   "site": 2,
+   "grade": "B"
+  },
+  {
+   "site": 4,
+   "grade": "B"
+  },
+  {
+   "site": 11,
+   "grade": "C"
+  },
+  {
+   "site": 17,
+   "grade": "B"
+  },
+  {
+   "site": 21,
+   "grade": "C"
+  },
+  {
+   "site": 26,
+   "grade": "C"
+  },
+  {
+   "site": 32,
+   "grade": "B"
+  },
+  {
+   "site": 45,
+   "grade": "B"
+  },
+  {
+   "site": 50,
+   "grade": "C"
+  },
+  {
+   "site": 57,
+   "grade": "C"
+  },
+  {
+   "site": 65,
+   "grade": "B"
+  },
+  {
+   "site": 71,
+   "grade": "B"
+  },
+  {
+   "site": 80,
+   "grade": "C"
+  },
+  {
+   "site": 87,
+   "grade": "B"
+  }
+ ]
+}
