@@ -1,0 +1,4 @@
+move,seed,n,reference_version,target,found,evaluations,best_energy,settings
+shear,381,38,v1,-173.928427,false,2573,-166.201574,"max_evals=2500;T=0.8;tol=1e-3;random start"
+surface_exchange,382,38,v1,-173.928427,false,2528,-169.201785,"max_evals=2500;T=0.8;tol=1e-3;random start"
+two_scale,383,38,v1,-173.928427,false,2953,-167.997568,"max_evals=2500;T=0.8;tol=1e-3;random start"
